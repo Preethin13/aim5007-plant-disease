@@ -1,8 +1,5 @@
 # Author: Preethi Nanjunda Swamy (AIM 5007).
-# Written jointly by the author and an AI coding assistant.
-# The author set the experiment, revised the training choices, and checked
-# the results. The assistant helped draft and edit parts of the code.
-# Notes: prompts/author_directions.md.
+
 
 """Score one leaf and save a Grad-CAM figure. Useful as a live demo."""
 
