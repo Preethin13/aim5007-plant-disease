@@ -1,0 +1,42 @@
+[
+  {
+    "count": 62,
+    "true": "Tomato \u2014 Late blight",
+    "predicted": "Potato \u2014 Late blight"
+  },
+  {
+    "count": 19,
+    "true": "Pepper, bell (healthy)",
+    "predicted": "Soybean (healthy)"
+  },
+  {
+    "count": 18,
+    "true": "Corn \u2014 Northern Leaf Blight",
+    "predicted": "Corn \u2014 Cercospora leaf spot Gray leaf spot"
+  },
+  {
+    "count": 17,
+    "true": "Tomato \u2014 Target Spot",
+    "predicted": "Tomato (healthy)"
+  },
+  {
+    "count": 14,
+    "true": "Pepper, bell (healthy)",
+    "predicted": "Cherry (healthy)"
+  },
+  {
+    "count": 12,
+    "true": "Tomato \u2014 Late blight",
+    "predicted": "Potato \u2014 Early blight"
+  },
+  {
+    "count": 11,
+    "true": "Tomato \u2014 Tomato Yellow Leaf Curl Virus",
+    "predicted": "Tomato \u2014 Spider mites Two-spotted spider mite"
+  },
+  {
+    "count": 10,
+    "true": "Tomato \u2014 Late blight",
+    "predicted": "Tomato \u2014 Early blight"
+  }
+]

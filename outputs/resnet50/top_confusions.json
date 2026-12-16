@@ -1,0 +1,42 @@
+[
+  {
+    "count": 14,
+    "true": "Corn \u2014 Cercospora leaf spot Gray leaf spot",
+    "predicted": "Corn \u2014 Northern Leaf Blight"
+  },
+  {
+    "count": 12,
+    "true": "Soybean (healthy)",
+    "predicted": "Pepper, bell (healthy)"
+  },
+  {
+    "count": 7,
+    "true": "Tomato \u2014 Early blight",
+    "predicted": "Tomato \u2014 Late blight"
+  },
+  {
+    "count": 5,
+    "true": "Tomato \u2014 Spider mites Two-spotted spider mite",
+    "predicted": "Tomato \u2014 Target Spot"
+  },
+  {
+    "count": 5,
+    "true": "Corn \u2014 Northern Leaf Blight",
+    "predicted": "Corn \u2014 Cercospora leaf spot Gray leaf spot"
+  },
+  {
+    "count": 4,
+    "true": "Tomato \u2014 Late blight",
+    "predicted": "Tomato \u2014 Early blight"
+  },
+  {
+    "count": 3,
+    "true": "Tomato \u2014 Target Spot",
+    "predicted": "Tomato (healthy)"
+  },
+  {
+    "count": 3,
+    "true": "Pepper, bell \u2014 Bacterial spot",
+    "predicted": "Pepper, bell (healthy)"
+  }
+]

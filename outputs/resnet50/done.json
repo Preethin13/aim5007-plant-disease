@@ -1,0 +1,16 @@
+{
+  "model": "resnet50",
+  "display_name": "ResNet-50",
+  "test_accuracy": 0.9925031998537209,
+  "test_macro_f1": 0.9904991955181238,
+  "test_weighted_f1": 0.9924992716128692,
+  "parameters": 23585894,
+  "best_val_macro_f1": 0.9888317854434661,
+  "best_phase": "finetune",
+  "best_epoch": 3,
+  "seed": 42,
+  "pretrained": true,
+  "class_weighted_loss": true,
+  "augmentation": true,
+  "full_data": true
+}

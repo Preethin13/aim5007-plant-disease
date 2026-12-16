@@ -1,0 +1,15 @@
+device mps  model ResNet-50
+train 37853  val batches will use the held-out leaves  test 10938  pretrained True  class weights True  augment True  strong augment False  freeze full  max train per class None
+parameters 23,585,894  class-weight range 0.26–9.58
+head phase trainable parameters 77,862
+head epoch 1/1  train loss 1.0339 acc 0.821  val loss 0.4736 acc 0.907 macroF1 0.880  103 img/s
+  saved best checkpoint (val macro-F1 0.8796)
+loaded the best head checkpoint before the second phase
+finetune trainable parameters 23,585,894
+finetune epoch 1/3  train loss 0.1393 acc 0.962  val loss 0.0674 acc 0.978 macroF1 0.971  35 img/s
+  saved best checkpoint (val macro-F1 0.9711)
+finetune epoch 2/3  train loss 0.0555 acc 0.986  val loss 0.0268 acc 0.991 macroF1 0.989  28 img/s
+  saved best checkpoint (val macro-F1 0.9886)
+finetune epoch 3/3  train loss 0.0283 acc 0.993  val loss 0.0144 acc 0.995 macroF1 0.994  26 img/s
+  saved best checkpoint (val macro-F1 0.9942)
+TEST accuracy 0.9930  macro-F1 0.9909  (checkpoint chosen by validation macro-F1, test scored once)

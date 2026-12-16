@@ -1,0 +1,42 @@
+[
+  {
+    "count": 14,
+    "true": "Corn \u2014 Northern Leaf Blight",
+    "predicted": "Corn \u2014 Cercospora leaf spot Gray leaf spot"
+  },
+  {
+    "count": 12,
+    "true": "Tomato \u2014 Tomato Yellow Leaf Curl Virus",
+    "predicted": "Tomato \u2014 Bacterial spot"
+  },
+  {
+    "count": 7,
+    "true": "Corn \u2014 Cercospora leaf spot Gray leaf spot",
+    "predicted": "Corn \u2014 Northern Leaf Blight"
+  },
+  {
+    "count": 6,
+    "true": "Tomato \u2014 Target Spot",
+    "predicted": "Tomato \u2014 Septoria leaf spot"
+  },
+  {
+    "count": 6,
+    "true": "Tomato \u2014 Early blight",
+    "predicted": "Tomato \u2014 Septoria leaf spot"
+  },
+  {
+    "count": 6,
+    "true": "Tomato \u2014 Early blight",
+    "predicted": "Tomato \u2014 Late blight"
+  },
+  {
+    "count": 4,
+    "true": "Tomato \u2014 Late blight",
+    "predicted": "Tomato \u2014 Bacterial spot"
+  },
+  {
+    "count": 4,
+    "true": "Tomato \u2014 Late blight",
+    "predicted": "Potato \u2014 Late blight"
+  }
+]

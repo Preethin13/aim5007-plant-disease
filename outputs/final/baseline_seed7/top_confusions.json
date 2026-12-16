@@ -1,0 +1,42 @@
+[
+  {
+    "count": 85,
+    "true": "Tomato \u2014 Target Spot",
+    "predicted": "Tomato (healthy)"
+  },
+  {
+    "count": 73,
+    "true": "Tomato \u2014 Spider mites Two-spotted spider mite",
+    "predicted": "Tomato (healthy)"
+  },
+  {
+    "count": 71,
+    "true": "Soybean (healthy)",
+    "predicted": "Cherry (healthy)"
+  },
+  {
+    "count": 52,
+    "true": "Tomato \u2014 Tomato Yellow Leaf Curl Virus",
+    "predicted": "Tomato \u2014 Spider mites Two-spotted spider mite"
+  },
+  {
+    "count": 28,
+    "true": "Tomato \u2014 Late blight",
+    "predicted": "Potato \u2014 Late blight"
+  },
+  {
+    "count": 26,
+    "true": "Grape \u2014 Black rot",
+    "predicted": "Grape \u2014 Esca (Black Measles)"
+  },
+  {
+    "count": 24,
+    "true": "Soybean (healthy)",
+    "predicted": "Grape (healthy)"
+  },
+  {
+    "count": 23,
+    "true": "Tomato \u2014 Late blight",
+    "predicted": "Tomato (healthy)"
+  }
+]

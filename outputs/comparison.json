@@ -1,0 +1,50 @@
+[
+  {
+    "model": "baseline",
+    "display_name": "CNN from scratch",
+    "test_accuracy": 0.8971475589687329,
+    "test_macro_f1": 0.8769675894627194,
+    "test_weighted_f1": 0.8980953332467956,
+    "parameters": 398662,
+    "best_val_macro_f1": 0.8775800400196702,
+    "best_phase": "baseline",
+    "best_epoch": 6,
+    "seed": 42,
+    "pretrained": false,
+    "class_weighted_loss": true,
+    "augmentation": true,
+    "full_data": true
+  },
+  {
+    "model": "resnet50",
+    "display_name": "ResNet-50",
+    "test_accuracy": 0.9925031998537209,
+    "test_macro_f1": 0.9904991955181238,
+    "test_weighted_f1": 0.9924992716128692,
+    "parameters": 23585894,
+    "best_val_macro_f1": 0.9888317854434661,
+    "best_phase": "finetune",
+    "best_epoch": 3,
+    "seed": 42,
+    "pretrained": true,
+    "class_weighted_loss": true,
+    "augmentation": true,
+    "full_data": true
+  },
+  {
+    "model": "efficientnet_b0",
+    "display_name": "EfficientNet-B0",
+    "test_accuracy": 0.9936917169500823,
+    "test_macro_f1": 0.9908941575110225,
+    "test_weighted_f1": 0.993688498674797,
+    "parameters": 4056226,
+    "best_val_macro_f1": 0.9918646299136585,
+    "best_phase": "finetune",
+    "best_epoch": 3,
+    "seed": 42,
+    "pretrained": true,
+    "class_weighted_loss": true,
+    "augmentation": true,
+    "full_data": true
+  }
+]

@@ -1,0 +1,80 @@
+[
+  {
+    "phase": "scratch",
+    "epoch": 1,
+    "lr": 0.001,
+    "train_loss": 2.302252083332621,
+    "train_accuracy": 0.32451853221673316,
+    "train_macro_f1": 0.27774626653812606,
+    "val_loss": 1.2695285573812511,
+    "val_accuracy": 0.612259702575263,
+    "val_macro_f1": 0.5532788492698518,
+    "seconds": 661.1954053329828,
+    "images_per_second": 60.06175545793033
+  },
+  {
+    "phase": "scratch",
+    "epoch": 2,
+    "lr": 0.0009343524478543751,
+    "train_loss": 0.9783830612026313,
+    "train_accuracy": 0.6866034396216945,
+    "train_macro_f1": 0.6338221538184655,
+    "val_loss": 0.7931669165789378,
+    "val_accuracy": 0.7604280014508524,
+    "val_macro_f1": 0.7399292683836137,
+    "seconds": 672.4842420829809,
+    "images_per_second": 58.394836034959454
+  },
+  {
+    "phase": "scratch",
+    "epoch": 3,
+    "lr": 0.000755,
+    "train_loss": 0.5813439073730919,
+    "train_accuracy": 0.8150741024489473,
+    "train_macro_f1": 0.7745121055886844,
+    "val_loss": 0.4787408193304549,
+    "val_accuracy": 0.8449401523394995,
+    "val_macro_f1": 0.8213953055247526,
+    "seconds": 671.3251358749985,
+    "images_per_second": 58.47350402810247
+  },
+  {
+    "phase": "scratch",
+    "epoch": 4,
+    "lr": 0.00051,
+    "train_loss": 0.38124411725665364,
+    "train_accuracy": 0.8809869759332153,
+    "train_macro_f1": 0.851134021297861,
+    "val_loss": 0.25406553412054245,
+    "val_accuracy": 0.9163946318462096,
+    "val_macro_f1": 0.8981816839852914,
+    "seconds": 652.0445553750033,
+    "images_per_second": 60.2239038967788
+  },
+  {
+    "phase": "scratch",
+    "epoch": 5,
+    "lr": 0.0002650000000000001,
+    "train_loss": 0.2557206420653578,
+    "train_accuracy": 0.9211158957017938,
+    "train_macro_f1": 0.8997101342706864,
+    "val_loss": 0.1890852292887728,
+    "val_accuracy": 0.9383387740297425,
+    "val_macro_f1": 0.9189115944503592,
+    "seconds": 649.4736576249998,
+    "images_per_second": 60.45607695998017
+  },
+  {
+    "phase": "scratch",
+    "epoch": 6,
+    "lr": 8.564755214562503e-05,
+    "train_loss": 0.17605056330534868,
+    "train_accuracy": 0.9448656645444219,
+    "train_macro_f1": 0.9321258342837967,
+    "val_loss": 0.1385030179812499,
+    "val_accuracy": 0.9570184983677911,
+    "val_macro_f1": 0.9487097112569542,
+    "seconds": 645.6320567930234,
+    "images_per_second": 60.828105199588556
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "count": 84,
+    "true": "Corn \u2014 Northern Leaf Blight",
+    "predicted": "Corn \u2014 Cercospora leaf spot Gray leaf spot"
+  },
+  {
+    "count": 61,
+    "true": "Tomato \u2014 Late blight",
+    "predicted": "Tomato \u2014 Early blight"
+  },
+  {
+    "count": 52,
+    "true": "Tomato \u2014 Septoria leaf spot",
+    "predicted": "Tomato \u2014 Early blight"
+  },
+  {
+    "count": 47,
+    "true": "Peach \u2014 Bacterial spot",
+    "predicted": "Peach (healthy)"
+  },
+  {
+    "count": 45,
+    "true": "Tomato (healthy)",
+    "predicted": "Cherry (healthy)"
+  },
+  {
+    "count": 40,
+    "true": "Tomato \u2014 Late blight",
+    "predicted": "Potato \u2014 Late blight"
+  },
+  {
+    "count": 33,
+    "true": "Tomato \u2014 Target Spot",
+    "predicted": "Tomato (healthy)"
+  },
+  {
+    "count": 25,
+    "true": "Tomato \u2014 Septoria leaf spot",
+    "predicted": "Tomato \u2014 Bacterial spot"
+  }
+]

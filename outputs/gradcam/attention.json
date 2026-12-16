@@ -1,0 +1,361 @@
+{
+  "model": "efficientnet_b0",
+  "images": 50,
+  "correct_images": 38,
+  "incorrect_images": 12,
+  "mean_leaf_attention": 0.8302841860055924,
+  "mean_leaf_attention_correct": 0.8485835186744991,
+  "mean_leaf_attention_incorrect": 0.7723362992207209,
+  "examples": [
+    {
+      "true": "Apple \u2014 Apple scab",
+      "predicted": "Apple \u2014 Apple scab",
+      "correct": true,
+      "confidence": 1.0,
+      "leaf_attention": 0.9788050651550293
+    },
+    {
+      "true": "Apple \u2014 Black rot",
+      "predicted": "Apple \u2014 Black rot",
+      "correct": true,
+      "confidence": 0.9999998807907104,
+      "leaf_attention": 0.9119269847869873
+    },
+    {
+      "true": "Apple \u2014 Cedar apple rust",
+      "predicted": "Apple \u2014 Cedar apple rust",
+      "correct": true,
+      "confidence": 0.84329754114151,
+      "leaf_attention": 0.9023062586784363
+    },
+    {
+      "true": "Apple (healthy)",
+      "predicted": "Apple (healthy)",
+      "correct": true,
+      "confidence": 0.9997780919075012,
+      "leaf_attention": 0.8012951612472534
+    },
+    {
+      "true": "Blueberry (healthy)",
+      "predicted": "Blueberry (healthy)",
+      "correct": true,
+      "confidence": 0.9999895095825195,
+      "leaf_attention": 0.878071665763855
+    },
+    {
+      "true": "Cherry \u2014 Powdery mildew",
+      "predicted": "Cherry \u2014 Powdery mildew",
+      "correct": true,
+      "confidence": 0.9999997615814209,
+      "leaf_attention": 0.9537403583526611
+    },
+    {
+      "true": "Cherry (healthy)",
+      "predicted": "Cherry (healthy)",
+      "correct": true,
+      "confidence": 0.9999887943267822,
+      "leaf_attention": 0.7977195978164673
+    },
+    {
+      "true": "Corn \u2014 Cercospora leaf spot Gray leaf spot",
+      "predicted": "Corn \u2014 Cercospora leaf spot Gray leaf spot",
+      "correct": true,
+      "confidence": 0.9887802600860596,
+      "leaf_attention": 0.8582928776741028
+    },
+    {
+      "true": "Corn \u2014 Common rust",
+      "predicted": "Corn \u2014 Common rust",
+      "correct": true,
+      "confidence": 0.9999995231628418,
+      "leaf_attention": 0.9196075797080994
+    },
+    {
+      "true": "Corn \u2014 Northern Leaf Blight",
+      "predicted": "Corn \u2014 Northern Leaf Blight",
+      "correct": true,
+      "confidence": 0.9996922016143799,
+      "leaf_attention": 0.7784482836723328
+    },
+    {
+      "true": "Corn (healthy)",
+      "predicted": "Corn (healthy)",
+      "correct": true,
+      "confidence": 0.9998356103897095,
+      "leaf_attention": 0.4843120872974396
+    },
+    {
+      "true": "Grape \u2014 Black rot",
+      "predicted": "Grape \u2014 Black rot",
+      "correct": true,
+      "confidence": 0.9999531507492065,
+      "leaf_attention": 0.954946756362915
+    },
+    {
+      "true": "Grape \u2014 Esca (Black Measles)",
+      "predicted": "Grape \u2014 Esca (Black Measles)",
+      "correct": true,
+      "confidence": 0.9999949932098389,
+      "leaf_attention": 0.9162145853042603
+    },
+    {
+      "true": "Grape \u2014 Leaf blight (Isariopsis Leaf Spot)",
+      "predicted": "Grape \u2014 Leaf blight (Isariopsis Leaf Spot)",
+      "correct": true,
+      "confidence": 0.9999972581863403,
+      "leaf_attention": 0.8924393057823181
+    },
+    {
+      "true": "Grape (healthy)",
+      "predicted": "Grape (healthy)",
+      "correct": true,
+      "confidence": 0.9998279809951782,
+      "leaf_attention": 0.7559558153152466
+    },
+    {
+      "true": "Orange \u2014 Haunglongbing (Citrus greening)",
+      "predicted": "Orange \u2014 Haunglongbing (Citrus greening)",
+      "correct": true,
+      "confidence": 0.5184001326560974,
+      "leaf_attention": 0.8989877700805664
+    },
+    {
+      "true": "Peach \u2014 Bacterial spot",
+      "predicted": "Peach \u2014 Bacterial spot",
+      "correct": true,
+      "confidence": 0.9999535083770752,
+      "leaf_attention": 0.8389468789100647
+    },
+    {
+      "true": "Peach (healthy)",
+      "predicted": "Peach (healthy)",
+      "correct": true,
+      "confidence": 0.9999957084655762,
+      "leaf_attention": 0.8279953002929688
+    },
+    {
+      "true": "Pepper, bell \u2014 Bacterial spot",
+      "predicted": "Pepper, bell \u2014 Bacterial spot",
+      "correct": true,
+      "confidence": 0.9998766183853149,
+      "leaf_attention": 0.9213452935218811
+    },
+    {
+      "true": "Pepper, bell (healthy)",
+      "predicted": "Pepper, bell (healthy)",
+      "correct": true,
+      "confidence": 0.9999997615814209,
+      "leaf_attention": 0.953363299369812
+    },
+    {
+      "true": "Potato \u2014 Early blight",
+      "predicted": "Potato \u2014 Early blight",
+      "correct": true,
+      "confidence": 0.9979652166366577,
+      "leaf_attention": 0.959296464920044
+    },
+    {
+      "true": "Potato \u2014 Late blight",
+      "predicted": "Potato \u2014 Late blight",
+      "correct": true,
+      "confidence": 0.9999570846557617,
+      "leaf_attention": 0.7470213770866394
+    },
+    {
+      "true": "Potato (healthy)",
+      "predicted": "Potato (healthy)",
+      "correct": true,
+      "confidence": 0.9942944645881653,
+      "leaf_attention": 0.7916356921195984
+    },
+    {
+      "true": "Raspberry (healthy)",
+      "predicted": "Raspberry (healthy)",
+      "correct": true,
+      "confidence": 0.9999101161956787,
+      "leaf_attention": 0.8377096056938171
+    },
+    {
+      "true": "Soybean (healthy)",
+      "predicted": "Soybean (healthy)",
+      "correct": true,
+      "confidence": 0.9993720650672913,
+      "leaf_attention": 0.8906876444816589
+    },
+    {
+      "true": "Squash \u2014 Powdery mildew",
+      "predicted": "Squash \u2014 Powdery mildew",
+      "correct": true,
+      "confidence": 0.9999943971633911,
+      "leaf_attention": 0.686694860458374
+    },
+    {
+      "true": "Strawberry \u2014 Leaf scorch",
+      "predicted": "Strawberry \u2014 Leaf scorch",
+      "correct": true,
+      "confidence": 0.999998927116394,
+      "leaf_attention": 0.8656765222549438
+    },
+    {
+      "true": "Strawberry (healthy)",
+      "predicted": "Strawberry (healthy)",
+      "correct": true,
+      "confidence": 0.9999697208404541,
+      "leaf_attention": 0.8928776383399963
+    },
+    {
+      "true": "Tomato \u2014 Bacterial spot",
+      "predicted": "Tomato \u2014 Bacterial spot",
+      "correct": true,
+      "confidence": 0.999815046787262,
+      "leaf_attention": 0.8475480079650879
+    },
+    {
+      "true": "Tomato \u2014 Early blight",
+      "predicted": "Tomato \u2014 Early blight",
+      "correct": true,
+      "confidence": 0.9994699358940125,
+      "leaf_attention": 0.8554970622062683
+    },
+    {
+      "true": "Tomato \u2014 Late blight",
+      "predicted": "Tomato \u2014 Late blight",
+      "correct": true,
+      "confidence": 0.9999873638153076,
+      "leaf_attention": 0.7953829765319824
+    },
+    {
+      "true": "Tomato \u2014 Leaf Mold",
+      "predicted": "Tomato \u2014 Leaf Mold",
+      "correct": true,
+      "confidence": 0.9999991655349731,
+      "leaf_attention": 0.9094138145446777
+    },
+    {
+      "true": "Tomato \u2014 Septoria leaf spot",
+      "predicted": "Tomato \u2014 Septoria leaf spot",
+      "correct": true,
+      "confidence": 0.9999978542327881,
+      "leaf_attention": 0.8688225746154785
+    },
+    {
+      "true": "Tomato \u2014 Spider mites Two-spotted spider mite",
+      "predicted": "Tomato \u2014 Spider mites Two-spotted spider mite",
+      "correct": true,
+      "confidence": 0.9996556043624878,
+      "leaf_attention": 0.8318266868591309
+    },
+    {
+      "true": "Tomato \u2014 Target Spot",
+      "predicted": "Tomato \u2014 Target Spot",
+      "correct": true,
+      "confidence": 0.9999594688415527,
+      "leaf_attention": 0.7901167869567871
+    },
+    {
+      "true": "Tomato \u2014 Tomato Yellow Leaf Curl Virus",
+      "predicted": "Tomato \u2014 Tomato Yellow Leaf Curl Virus",
+      "correct": true,
+      "confidence": 0.9991254210472107,
+      "leaf_attention": 0.8944893479347229
+    },
+    {
+      "true": "Tomato \u2014 Tomato mosaic virus",
+      "predicted": "Tomato \u2014 Tomato mosaic virus",
+      "correct": true,
+      "confidence": 0.9999417066574097,
+      "leaf_attention": 0.7284021377563477
+    },
+    {
+      "true": "Tomato (healthy)",
+      "predicted": "Tomato (healthy)",
+      "correct": true,
+      "confidence": 0.9991065859794617,
+      "leaf_attention": 0.8283535838127136
+    },
+    {
+      "true": "Corn \u2014 Northern Leaf Blight",
+      "predicted": "Corn \u2014 Cercospora leaf spot Gray leaf spot",
+      "correct": false,
+      "confidence": 0.5419747233390808,
+      "leaf_attention": 0.9035024642944336
+    },
+    {
+      "true": "Tomato \u2014 Late blight",
+      "predicted": "Tomato \u2014 Bacterial spot",
+      "correct": false,
+      "confidence": 0.551764726638794,
+      "leaf_attention": 0.7730594873428345
+    },
+    {
+      "true": "Grape \u2014 Esca (Black Measles)",
+      "predicted": "Grape \u2014 Black rot",
+      "correct": false,
+      "confidence": 0.8436030149459839,
+      "leaf_attention": 0.8582560420036316
+    },
+    {
+      "true": "Corn \u2014 Cercospora leaf spot Gray leaf spot",
+      "predicted": "Corn \u2014 Northern Leaf Blight",
+      "correct": false,
+      "confidence": 0.7316757440567017,
+      "leaf_attention": 0.8898867964744568
+    },
+    {
+      "true": "Tomato \u2014 Late blight",
+      "predicted": "Tomato \u2014 Bacterial spot",
+      "correct": false,
+      "confidence": 0.39816394448280334,
+      "leaf_attention": 0.6906057000160217
+    },
+    {
+      "true": "Corn \u2014 Northern Leaf Blight",
+      "predicted": "Corn \u2014 Cercospora leaf spot Gray leaf spot",
+      "correct": false,
+      "confidence": 0.9418240189552307,
+      "leaf_attention": 0.9146788120269775
+    },
+    {
+      "true": "Tomato \u2014 Early blight",
+      "predicted": "Tomato \u2014 Septoria leaf spot",
+      "correct": false,
+      "confidence": 0.7404792308807373,
+      "leaf_attention": 0.7127701044082642
+    },
+    {
+      "true": "Potato (healthy)",
+      "predicted": "Soybean (healthy)",
+      "correct": false,
+      "confidence": 0.5443311333656311,
+      "leaf_attention": 0.8382192254066467
+    },
+    {
+      "true": "Corn \u2014 Northern Leaf Blight",
+      "predicted": "Corn \u2014 Cercospora leaf spot Gray leaf spot",
+      "correct": false,
+      "confidence": 0.9995076656341553,
+      "leaf_attention": 0.5254468321800232
+    },
+    {
+      "true": "Tomato \u2014 Target Spot",
+      "predicted": "Tomato \u2014 Septoria leaf spot",
+      "correct": false,
+      "confidence": 0.8882667422294617,
+      "leaf_attention": 0.6819266676902771
+    },
+    {
+      "true": "Tomato \u2014 Spider mites Two-spotted spider mite",
+      "predicted": "Tomato \u2014 Septoria leaf spot",
+      "correct": false,
+      "confidence": 0.8476551175117493,
+      "leaf_attention": 0.6473351120948792
+    },
+    {
+      "true": "Tomato \u2014 Early blight",
+      "predicted": "Tomato \u2014 Late blight",
+      "correct": false,
+      "confidence": 0.8951372504234314,
+      "leaf_attention": 0.8323483467102051
+    }
+  ]
+}

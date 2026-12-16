@@ -1,0 +1,37 @@
+{
+  "run": "final/efficientnet_b0_seed123",
+  "model": "efficientnet_b0",
+  "split": "test",
+  "images": 236,
+  "skipped_unreadable": [],
+  "classes": 27,
+  "accuracy": 0.2584745762711864,
+  "macro_f1": 0.24627156200283035,
+  "lowest_recall": [
+    {
+      "class": "Corn \u2014 Common rust",
+      "support": 10,
+      "recall": 0.0
+    },
+    {
+      "class": "Tomato \u2014 Tomato mosaic virus",
+      "support": 10,
+      "recall": 0.0
+    },
+    {
+      "class": "Peach (healthy)",
+      "support": 9,
+      "recall": 0.0
+    },
+    {
+      "class": "Pepper, bell \u2014 Bacterial spot",
+      "support": 9,
+      "recall": 0.0
+    },
+    {
+      "class": "Tomato \u2014 Bacterial spot",
+      "support": 9,
+      "recall": 0.0
+    }
+  ]
+}

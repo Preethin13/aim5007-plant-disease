@@ -1,0 +1,20 @@
+{
+  "model": "baseline",
+  "display_name": "CNN from scratch",
+  "test_accuracy": 0.8710001828487841,
+  "test_macro_f1": 0.8477700768754302,
+  "test_weighted_f1": 0.8715226293363216,
+  "parameters": 398662,
+  "best_val_macro_f1": 0.8454039411990194,
+  "best_phase": "baseline",
+  "best_epoch": 5,
+  "seed": 123,
+  "pretrained": false,
+  "class_weighted_loss": true,
+  "augmentation": true,
+  "strong_augmentation": false,
+  "freeze_depth": "scratch",
+  "max_train_per_class": null,
+  "train_images": 37853,
+  "full_data": true
+}

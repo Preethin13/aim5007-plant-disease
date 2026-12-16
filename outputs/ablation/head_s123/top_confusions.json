@@ -1,0 +1,42 @@
+[
+  {
+    "count": 54,
+    "true": "Corn \u2014 Northern Leaf Blight",
+    "predicted": "Corn \u2014 Cercospora leaf spot Gray leaf spot"
+  },
+  {
+    "count": 41,
+    "true": "Tomato \u2014 Late blight",
+    "predicted": "Tomato \u2014 Early blight"
+  },
+  {
+    "count": 32,
+    "true": "Tomato \u2014 Spider mites Two-spotted spider mite",
+    "predicted": "Tomato \u2014 Target Spot"
+  },
+  {
+    "count": 28,
+    "true": "Tomato \u2014 Septoria leaf spot",
+    "predicted": "Tomato \u2014 Early blight"
+  },
+  {
+    "count": 24,
+    "true": "Tomato \u2014 Septoria leaf spot",
+    "predicted": "Tomato \u2014 Bacterial spot"
+  },
+  {
+    "count": 21,
+    "true": "Peach \u2014 Bacterial spot",
+    "predicted": "Peach (healthy)"
+  },
+  {
+    "count": 20,
+    "true": "Tomato \u2014 Late blight",
+    "predicted": "Potato \u2014 Late blight"
+  },
+  {
+    "count": 18,
+    "true": "Tomato \u2014 Septoria leaf spot",
+    "predicted": "Tomato \u2014 Late blight"
+  }
+]

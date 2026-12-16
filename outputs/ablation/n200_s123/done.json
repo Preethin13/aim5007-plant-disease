@@ -1,0 +1,20 @@
+{
+  "model": "efficientnet_b0",
+  "display_name": "EfficientNet-B0",
+  "test_accuracy": 0.9733040775278844,
+  "test_macro_f1": 0.9662638376361201,
+  "test_weighted_f1": 0.9734055154083853,
+  "parameters": 4056226,
+  "best_val_macro_f1": 0.9695077951487967,
+  "best_phase": "finetune",
+  "best_epoch": 3,
+  "seed": 123,
+  "pretrained": true,
+  "class_weighted_loss": true,
+  "augmentation": true,
+  "strong_augmentation": false,
+  "freeze_depth": "full",
+  "max_train_per_class": 200,
+  "train_images": 7495,
+  "full_data": true
+}

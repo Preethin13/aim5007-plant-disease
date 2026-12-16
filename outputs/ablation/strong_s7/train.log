@@ -1,0 +1,15 @@
+device mps  model EfficientNet-B0
+train 37853  val batches will use the held-out leaves  test 10938  pretrained True  class weights True  augment True  strong augment True  freeze full  max train per class None
+parameters 4,056,226  class-weight range 0.26–9.58
+head phase trainable parameters 48,678
+head epoch 1/1  train loss 1.1891 acc 0.737  val loss 0.4596 acc 0.879 macroF1 0.849  213 img/s
+  saved best checkpoint (val macro-F1 0.8489)
+loaded the best head checkpoint before the second phase
+finetune trainable parameters 4,056,226
+finetune epoch 1/3  train loss 0.2635 acc 0.922  val loss 0.0735 acc 0.975 macroF1 0.971  60 img/s
+  saved best checkpoint (val macro-F1 0.9712)
+finetune epoch 2/3  train loss 0.1215 acc 0.965  val loss 0.0625 acc 0.979 macroF1 0.972  59 img/s
+  saved best checkpoint (val macro-F1 0.9717)
+finetune epoch 3/3  train loss 0.0808 acc 0.976  val loss 0.0358 acc 0.990 macroF1 0.989  59 img/s
+  saved best checkpoint (val macro-F1 0.9885)
+TEST accuracy 0.9892  macro-F1 0.9852  (checkpoint chosen by validation macro-F1, test scored once)

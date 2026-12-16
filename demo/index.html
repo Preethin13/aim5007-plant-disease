@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Plant Disease Classifier</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="mark" aria-hidden="true"></span>
+      <div>
+        <strong>Plant Disease Classifier</strong>
+        <span>Upload one leaf. Read the disease.</span>
+      </div>
+    </div>
+    <nav class="course">
+      <a href="results.html">Test scores</a>
+      <span>AIM 5007 · Preethi Nanjunda Swamy</span>
+    </nav>
+  </header>
+
+  <main class="workspace">
+    <section class="upload-card">
+      <h1>What is on this leaf?</h1>
+      <p class="lead">Upload a photograph of a single leaf. The page names the condition and opens a short note.</p>
+      <button id="drop" class="drop" type="button">
+        <img id="preview" alt="" hidden>
+        <span id="drop-copy">
+          <strong>Upload a leaf photograph</strong>
+          <span>Drop a file here, or click to browse</span>
+        </span>
+      </button>
+      <input id="file" type="file" accept="image/*" hidden>
+      <p id="status" class="status" role="status">A clear photo of one leaf works best.</p>
+    </section>
+
+    <section class="live">
+      <div id="result" class="report" aria-live="polite" hidden></div>
+      <div class="guide">
+        <div class="guide-head">
+          <h2>Disease guide</h2>
+          <p id="guide-count" class="hint">Loading the 38 conditions.</p>
+        </div>
+        <input id="search" class="search" type="search" placeholder="Search a disease, pest, or crop" aria-label="Search the disease guide">
+        <div id="crops" class="chips" role="tablist" aria-label="Crops"></div>
+        <div class="guide-body">
+          <div id="list" class="disease-list" role="listbox" aria-label="Conditions"></div>
+          <article id="detail" class="detail"></article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>For a crop decision, confirm the leaf with a plant pathologist or a local extension service.</p>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>

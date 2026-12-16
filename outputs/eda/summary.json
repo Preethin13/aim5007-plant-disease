@@ -1,0 +1,19 @@
+{
+  "num_classes": 38,
+  "train": {
+    "images": 37853,
+    "classes_present": 38,
+    "leaves": 13930
+  },
+  "val": {
+    "images": 5514,
+    "classes_present": 38,
+    "leaves": 2033
+  },
+  "test": {
+    "images": 10938,
+    "classes_present": 38,
+    "leaves": 4052
+  },
+  "note": "Train, validation, and test are leaf-grouped (about 70/10/20). Copy shots of the same leaf cannot fall into more than one split."
+}

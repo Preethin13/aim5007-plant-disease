@@ -1,0 +1,56 @@
+{
+  "model": "efficientnet_b0",
+  "display_name": "EfficientNet-B0",
+  "mean_leaf_attention": 0.8485719263553619,
+  "examples": [
+    {
+      "true": "Apple \u2014 Black rot",
+      "predicted": "Apple \u2014 Black rot",
+      "correct": true,
+      "confidence": 1.0,
+      "leaf_attention": 0.9275234937667847,
+      "path": "/Users/preet/Desktop/Neural Networks and deep learning/data/plantvillage/raw/color/Apple___Black_rot/c5a5ffe1-6687-412b-9a06-31c9aee8066b___JR_FrgE.S 3037.JPG"
+    },
+    {
+      "true": "Tomato \u2014 Target Spot",
+      "predicted": "Tomato \u2014 Target Spot",
+      "correct": true,
+      "confidence": 1.0,
+      "leaf_attention": 0.8894805312156677,
+      "path": "/Users/preet/Desktop/Neural Networks and deep learning/data/plantvillage/raw/color/Tomato___Target_Spot/aed4284a-98bb-4fab-a2de-764f5a3fda68___Com.G_TgS_FL 0927.JPG"
+    },
+    {
+      "true": "Tomato \u2014 Early blight",
+      "predicted": "Tomato \u2014 Early blight",
+      "correct": true,
+      "confidence": 1.0,
+      "leaf_attention": 0.9766203761100769,
+      "path": "/Users/preet/Desktop/Neural Networks and deep learning/data/plantvillage/raw/color/Tomato___Early_blight/57ff9c36-2345-4401-986e-d9c06a784c15___RS_Erly.B 9515.JPG"
+    },
+    {
+      "true": "Tomato \u2014 Spider mites Two-spotted spider mite",
+      "predicted": "Tomato \u2014 Spider mites Two-spotted spider mite",
+      "correct": true,
+      "confidence": 1.0,
+      "leaf_attention": 0.9051256775856018,
+      "path": "/Users/preet/Desktop/Neural Networks and deep learning/data/plantvillage/raw/color/Tomato___Spider_mites Two-spotted_spider_mite/d83e3292-0be8-43b9-8215-4705a452a08a___Com.G_SpM_FL 1642.JPG"
+    },
+    {
+      "true": "Corn \u2014 Common rust",
+      "predicted": "Corn \u2014 Northern Leaf Blight",
+      "correct": false,
+      "confidence": 0.9999637603759766,
+      "leaf_attention": 0.8672345876693726,
+      "path": "/Users/preet/Desktop/Neural Networks and deep learning/data/plantvillage/raw/color/Corn_(maize)___Common_rust_/RS_Rust 1949.JPG"
+    },
+    {
+      "true": "Corn \u2014 Northern Leaf Blight",
+      "predicted": "Corn \u2014 Cercospora leaf spot Gray leaf spot",
+      "correct": false,
+      "confidence": 0.9995076656341553,
+      "leaf_attention": 0.525446891784668,
+      "path": "/Users/preet/Desktop/Neural Networks and deep learning/data/plantvillage/raw/color/Corn_(maize)___Northern_Leaf_Blight/a3be7c5c-5a5c-4b66-87f9-d74a9d5d409d___RS_NLB 4228 copy.jpg"
+    }
+  ],
+  "reading": "Leaf attention is the share of Grad-CAM mass that is not the plain backdrop. A high value means the explanation sits on the leaf. It does not prove the model is using the lesion rather than leaf shape or color, and laboratory backgrounds make that distinction easier than a field photo."
+}

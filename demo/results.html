@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Official test results</title>
+  <link rel="stylesheet" href="results.css">
+</head>
+<body>
+  <header class="bar">
+    <a class="back" href="/">Classifier</a>
+    <span>AIM 5007 · Preethi Nanjunda Swamy</span>
+  </header>
+
+  <article class="sheet" id="laboratory">
+    <p class="kicker">Official test results · PlantVillage laboratory photographs</p>
+    <h1>Plant disease classification</h1>
+    <p class="sub">One leaf image, 38 classes. The target is 98% test accuracy. The checkpoint was chosen on validation macro-F1. The test set was scored once.</p>
+    <div id="hero" class="hero"></div>
+  </article>
+
+  <article class="sheet">
+    <p class="kicker">Mean ± standard deviation over seeds 42, 7, and 123</p>
+    <h2>Accuracy and macro-F1</h2>
+    <table id="scores">
+      <thead>
+        <tr>
+          <th>Model</th>
+          <th>Parameters</th>
+          <th>Laboratory accuracy</th>
+          <th>Laboratory macro-F1</th>
+          <th>Field accuracy</th>
+          <th>Field macro-F1</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+    <p class="note" id="note"></p>
+  </article>
+
+  <article class="sheet split">
+    <div>
+      <p class="kicker">External test · PlantDoc field photographs</p>
+      <h2>The same models, outside the laboratory</h2>
+      <div id="field" class="field"></div>
+      <p class="note">PlantDoc was not used for training or for choosing the checkpoint.</p>
+    </div>
+    <div>
+      <p class="kicker">Grad-CAM · EfficientNet-B0 · 50 test images</p>
+      <h2>Where the explanation falls</h2>
+      <div id="attention" class="attention"></div>
+      <img src="/figures/plantdoc.png" alt="Laboratory accuracy compared with PlantDoc field accuracy">
+    </div>
+  </article>
+
+  <article class="sheet">
+    <p class="kicker">EfficientNet-B0 · one change at a time · three seeds</p>
+    <h2>Ablation studies</h2>
+    <table id="ablations">
+      <thead>
+        <tr>
+          <th>Setting</th>
+          <th>Laboratory accuracy</th>
+          <th>Laboratory macro-F1</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+    <p class="note" id="strong-note"></p>
+  </article>
+  <script src="results.js"></script>
+</body>
+</html>

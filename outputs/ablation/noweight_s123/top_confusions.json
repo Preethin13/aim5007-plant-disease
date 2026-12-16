@@ -1,0 +1,42 @@
+[
+  {
+    "count": 15,
+    "true": "Tomato \u2014 Early blight",
+    "predicted": "Tomato \u2014 Late blight"
+  },
+  {
+    "count": 14,
+    "true": "Corn \u2014 Northern Leaf Blight",
+    "predicted": "Corn \u2014 Cercospora leaf spot Gray leaf spot"
+  },
+  {
+    "count": 13,
+    "true": "Tomato \u2014 Spider mites Two-spotted spider mite",
+    "predicted": "Tomato \u2014 Target Spot"
+  },
+  {
+    "count": 9,
+    "true": "Corn \u2014 Cercospora leaf spot Gray leaf spot",
+    "predicted": "Corn \u2014 Northern Leaf Blight"
+  },
+  {
+    "count": 3,
+    "true": "Raspberry (healthy)",
+    "predicted": "Cherry (healthy)"
+  },
+  {
+    "count": 3,
+    "true": "Grape \u2014 Black rot",
+    "predicted": "Grape \u2014 Esca (Black Measles)"
+  },
+  {
+    "count": 2,
+    "true": "Tomato (healthy)",
+    "predicted": "Tomato \u2014 Target Spot"
+  },
+  {
+    "count": 2,
+    "true": "Tomato \u2014 Leaf Mold",
+    "predicted": "Tomato \u2014 Late blight"
+  }
+]

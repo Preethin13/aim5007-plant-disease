@@ -1,0 +1,268 @@
+{
+  "Apple — Apple scab": {
+    "kind": "disease",
+    "cause": "The fungus Venturia inaequalis.",
+    "summary": "Apple scab is a common fungal disease of apple leaves and fruit. It spreads most readily in cool, wet spring weather.",
+    "signs": ["Olive-green to brown spots on the leaf", "Spots that become raised or velvety", "Later, scabby patches on the fruit"],
+    "next": "Remove fallen leaves, because the fungus overwinters there. A plant pathologist or local extension service can confirm the spot and suggest a spray schedule for that orchard."
+  },
+  "Apple — Black rot": {
+    "kind": "disease",
+    "cause": "The fungus Botryosphaeria obtusa.",
+    "summary": "Black rot infects apple leaves, fruit, and wood. On leaves it often makes a round spot with a dark margin, sometimes called a frog-eye spot.",
+    "signs": ["Round brown leaf spots with a purple or dark edge", "A lighter center in older spots", "Fruit that turns brown and black, often starting at the blossom end"],
+    "next": "Prune out dead wood and mummified fruit, which carry the fungus. Confirmation matters, because frog-eye spots can resemble other leaf spots."
+  },
+  "Apple — Cedar apple rust": {
+    "kind": "disease",
+    "cause": "The fungus Gymnosporangium juniperi-virginianae. It needs both apple and a juniper or cedar host.",
+    "summary": "Cedar apple rust makes bright yellow-orange spots on apple leaves. The fungus spends part of its life on nearby junipers.",
+    "signs": ["Yellow to orange spots on the upper leaf", "Small dark dots in the center of a spot", "Tube-like structures on the underside in wet weather"],
+    "next": "The disease is milder when apple and cedar are farther apart. Resistant apple varieties and removal of nearby galls on juniper reduce pressure."
+  },
+  "Apple (healthy)": {
+    "kind": "healthy",
+    "cause": "No disease pattern was the model's top class.",
+    "summary": "The photograph is classified as a healthy apple leaf. The leaf color and surface do not match the disease classes the model was trained to recognize.",
+    "signs": ["Even green color", "No spreading spots, powder, or orange pustules"],
+    "next": "A single photo cannot rule out a problem that has not shown yet. Check new growth after rain."
+  },
+  "Blueberry (healthy)": {
+    "kind": "healthy",
+    "cause": "No disease pattern was the model's top class.",
+    "summary": "The photograph is classified as a healthy blueberry leaf.",
+    "signs": ["Even green color", "No widespread spotting, scorch, or mold"],
+    "next": "Keep watching new leaves. Stress, mites, and nutrient problems can look similar to disease and are not separate classes in this model."
+  },
+  "Cherry — Powdery mildew": {
+    "kind": "disease",
+    "cause": "A powdery mildew fungus, Podosphaera clandestina.",
+    "summary": "Powdery mildew grows as a white, powdery coating on cherry leaves. It is favored by warm days, cool nights, and humidity, even when the leaves are not wet.",
+    "signs": ["White powder on the leaf surface", "Leaves that curl or look pale", "Young shoots that grow poorly"],
+    "next": "Improve air flow in the canopy. A local extension service can distinguish mildew from spray residue, which can also look white."
+  },
+  "Cherry (healthy)": {
+    "kind": "healthy",
+    "cause": "No disease pattern was the model's top class.",
+    "summary": "The photograph is classified as a healthy cherry leaf.",
+    "signs": ["Even green color", "No white powder or spreading spots"],
+    "next": "Recheck after humid weather, when powdery mildew is more likely to appear."
+  },
+  "Corn — Cercospora leaf spot Gray leaf spot": {
+    "kind": "disease",
+    "cause": "The fungus Cercospora zeae-maydis.",
+    "summary": "Gray leaf spot makes long, rectangular lesions on corn. The spots stay between the veins, so they look like gray or tan streaks.",
+    "signs": ["Narrow rectangular spots bounded by the veins", "Tan to gray color", "Lesions that join in severe cases"],
+    "next": "This disease is easy to confuse with northern leaf blight. A laboratory can separate them. Residue from an infected crop carries the fungus into the next season."
+  },
+  "Corn — Common rust": {
+    "kind": "disease",
+    "cause": "The fungus Puccinia sorghi.",
+    "summary": "Common rust produces small reddish-brown pustules on corn leaves. The pustules break the leaf surface and release powdery spores.",
+    "signs": ["Scattered reddish-brown pustules on both sides of the leaf", "Powder that rubs off", "Yellowing around older pustules"],
+    "next": "Resistant hybrids are the usual control. Pustules distinguish rust from the flat spots of gray leaf spot and northern leaf blight."
+  },
+  "Corn — Northern Leaf Blight": {
+    "kind": "disease",
+    "cause": "The fungus Exserohilum turcicum.",
+    "summary": "Northern leaf blight makes long, cigar-shaped lesions on corn. The spots are tan or gray-green and can be several centimeters long.",
+    "signs": ["Long elliptical tan lesions", "Lesions that follow the length of the leaf", "In humid weather, dark spores in the lesion"],
+    "next": "The model's remaining laboratory errors are often between this disease and gray leaf spot. The shape of the lesion is the usual way to tell them apart."
+  },
+  "Corn (healthy)": {
+    "kind": "healthy",
+    "cause": "No disease pattern was the model's top class.",
+    "summary": "The photograph is classified as a healthy corn leaf.",
+    "signs": ["Even green color", "No pustules or long tan lesions"],
+    "next": "Scout again around tasseling, when leaf diseases usually become easier to see."
+  },
+  "Grape — Black rot": {
+    "kind": "disease",
+    "cause": "The fungus Guignardia bidwellii.",
+    "summary": "Black rot infects grape leaves and fruit. Leaf spots are tan or brown, and tiny black fruiting bodies often form inside them.",
+    "signs": ["Tan circular leaf spots", "A dark ring at the edge of a spot", "Black dots inside the spot", "Fruit that shrivels into a black mummy"],
+    "next": "Remove mummified berries. They release spores the next season. Wet leaves are when new infections occur."
+  },
+  "Grape — Esca (Black Measles)": {
+    "kind": "disease",
+    "cause": "A complex of wood-infecting fungi. The leaf symptom is often called black measles.",
+    "summary": "Esca is a disease of the grapevine wood. Leaves show a tiger-stripe pattern: yellow or red bands between the veins, with green tissue along the veins.",
+    "signs": ["Chlorotic stripes between the veins", "Green tissue left along the veins", "In severe cases, sudden collapse of a shoot"],
+    "next": "Because the infection is in the wood, cutting out a spotted leaf does not remove it. Diagnosis usually includes the trunk and cordon, not the leaf alone."
+  },
+  "Grape — Leaf blight (Isariopsis Leaf Spot)": {
+    "kind": "disease",
+    "cause": "The fungus Pseudocercospora vitis, long called Isariopsis.",
+    "summary": "This leaf blight makes irregular brown spots on grape leaves. Older spots can dry and drop out, leaving a ragged leaf.",
+    "signs": ["Brown, often angular spots", "A darker border around the spot", "Holes where dead tissue falls out"],
+    "next": "It is less destructive than black rot in many vineyards, but heavy spotting reduces the leaf area the vine can use."
+  },
+  "Grape (healthy)": {
+    "kind": "healthy",
+    "cause": "No disease pattern was the model's top class.",
+    "summary": "The photograph is classified as a healthy grape leaf.",
+    "signs": ["Even green color", "No round tan spots, black dots, or tiger-stripe bands"],
+    "next": "Check both sides of the leaf after a wet period. Black rot spots are easy to miss when they are small."
+  },
+  "Orange — Haunglongbing (Citrus greening)": {
+    "kind": "disease",
+    "cause": "A bacterium, Candidatus Liberibacter, spread by the Asian citrus psyllid. The dataset spells the disease Haunglongbing.",
+    "summary": "Citrus greening is a serious, graft- and insect-spread disease of citrus. Leaves show blotchy yellow mottling that is not the same on both sides of the midrib.",
+    "signs": ["Blotchy yellow mottle on a leaf", "Yellow shoots among green ones", "Lopsided, bitter fruit on a diseased tree"],
+    "next": "This is a regulated disease in many regions. A positive-looking leaf should be reported to the local agriculture authority rather than treated at home."
+  },
+  "Peach — Bacterial spot": {
+    "kind": "disease",
+    "cause": "The bacterium Xanthomonas arboricola pv. pruni.",
+    "summary": "Bacterial spot makes small angular spots on peach leaves and pitted spots on the fruit. The leaf tissue in a spot often dies and falls out.",
+    "signs": ["Small angular dark spots", "Shot holes where spots drop out", "Leaves that turn yellow and drop", "Cracked or pitted fruit"],
+    "next": "The bacterium spreads in rain and wind. Copper programs are a common orchard practice; a local advisor should set the timing."
+  },
+  "Peach (healthy)": {
+    "kind": "healthy",
+    "cause": "No disease pattern was the model's top class.",
+    "summary": "The photograph is classified as a healthy peach leaf.",
+    "signs": ["Even green color", "No angular spots or shot holes"],
+    "next": "Inspect fruit as well as leaves. Bacterial spot is often more obvious on the fruit."
+  },
+  "Pepper, bell — Bacterial spot": {
+    "kind": "disease",
+    "cause": "Xanthomonas bacteria.",
+    "summary": "Bacterial spot of bell pepper causes small dark leaf spots, often with a yellow halo. Fruit can develop raised, scab-like spots.",
+    "signs": ["Small water-soaked spots that turn brown", "A yellow halo around some spots", "Spots that merge in wet weather", "Scabby fruit"],
+    "next": "Use clean seed and avoid working in the plants while they are wet. The disease spreads in splashing water."
+  },
+  "Pepper, bell (healthy)": {
+    "kind": "healthy",
+    "cause": "No disease pattern was the model's top class.",
+    "summary": "The photograph is classified as a healthy bell pepper leaf.",
+    "signs": ["Even green color", "No dark spots with yellow halos"],
+    "next": "Recheck after overhead watering or rain, when bacterial spot spreads."
+  },
+  "Potato — Early blight": {
+    "kind": "disease",
+    "cause": "The fungus Alternaria solani.",
+    "summary": "Early blight makes dark leaf spots with concentric rings, like a target. It usually starts on older leaves.",
+    "signs": ["Brown spots with rings", "A yellow halo around some spots", "Older, lower leaves affected first"],
+    "next": "Do not confuse it with late blight, which is faster and more destructive. Target-like rings point toward early blight."
+  },
+  "Potato — Late blight": {
+    "kind": "disease",
+    "cause": "The water mold Phytophthora infestans.",
+    "summary": "Late blight is the disease that caused the Irish potato famine. Leaves develop large water-soaked blotches that turn brown, and white mold can appear on the underside in humidity.",
+    "signs": ["Large dark, water-soaked blotches", "Pale green edge around a fresh lesion", "White growth on the underside in wet weather", "Rapid death of the foliage"],
+    "next": "Act quickly if late blight is suspected. It spreads in cool, wet weather and can destroy a crop. A confirmed case should be reported to a local advisor."
+  },
+  "Potato (healthy)": {
+    "kind": "healthy",
+    "cause": "No disease pattern was the model's top class.",
+    "summary": "The photograph is classified as a healthy potato leaf.",
+    "signs": ["Even green color", "No target spots or large water-soaked blotches"],
+    "next": "Scout during cool wet weather, which favors late blight."
+  },
+  "Raspberry (healthy)": {
+    "kind": "healthy",
+    "cause": "No disease pattern was the model's top class.",
+    "summary": "The photograph is classified as a healthy raspberry leaf.",
+    "signs": ["Even green color", "No widespread spots, rust, or cane lesions in the frame"],
+    "next": "This model only has a healthy raspberry class, so it cannot name a raspberry disease."
+  },
+  "Soybean (healthy)": {
+    "kind": "healthy",
+    "cause": "No disease pattern was the model's top class.",
+    "summary": "The photograph is classified as a healthy soybean leaf.",
+    "signs": ["Even green color", "No mosaic, rust pustules, or spreading lesions"],
+    "next": "This model only has a healthy soybean class, so a diseased soybean leaf may be forced into this class or into another crop."
+  },
+  "Squash — Powdery mildew": {
+    "kind": "disease",
+    "cause": "Powdery mildew fungi, commonly Podosphaera xanthii.",
+    "summary": "Powdery mildew of squash is a white, powdery growth on the leaf. It spreads in warm, dry days with humid nights.",
+    "signs": ["White powdery patches", "Patches that cover the upper leaf", "Yellowing and death of older leaves"],
+    "next": "Give plants space and sun. The white growth on the top of the leaf is the usual field sign."
+  },
+  "Strawberry — Leaf scorch": {
+    "kind": "disease",
+    "cause": "The fungus Diplocarpon earlianum.",
+    "summary": "Leaf scorch makes many small purple spots on strawberry leaves. The tissue between spots can turn red or brown, so the leaf looks scorched.",
+    "signs": ["Small irregular purple spots", "No pale center, unlike common leaf spot", "Brown or red tissue between crowded spots"],
+    "next": "Remove dead leaves after harvest. Crowded, wet plantings favor the fungus."
+  },
+  "Strawberry (healthy)": {
+    "kind": "healthy",
+    "cause": "No disease pattern was the model's top class.",
+    "summary": "The photograph is classified as a healthy strawberry leaf.",
+    "signs": ["Even green color", "No purple spotting or scorched patches"],
+    "next": "Look at both the leaf and the fruit. Some strawberry problems show on the berry first."
+  },
+  "Tomato — Bacterial spot": {
+    "kind": "disease",
+    "cause": "Xanthomonas bacteria.",
+    "summary": "Bacterial spot causes small dark spots on tomato leaves, stems, and fruit. Leaf spots may have a yellow halo, and fruit spots are scabby.",
+    "signs": ["Small greasy or dark spots", "Yellowing around leaf spots", "Raised scabby spots on fruit"],
+    "next": "It spreads in splashing water and on wet hands or tools. Avoid working the plants while the foliage is wet."
+  },
+  "Tomato — Early blight": {
+    "kind": "disease",
+    "cause": "The fungus Alternaria solani.",
+    "summary": "Early blight of tomato makes brown spots with concentric rings, usually on older leaves first. A yellow halo is common.",
+    "signs": ["Target-like rings in a brown spot", "Lower leaves affected first", "Yellowing around the lesion"],
+    "next": "Remove the worst lower leaves and avoid wetting the foliage. Rings help separate it from late blight and septoria."
+  },
+  "Tomato — Late blight": {
+    "kind": "disease",
+    "cause": "The water mold Phytophthora infestans.",
+    "summary": "Late blight causes large brown blotches on tomato leaves and can kill a plant quickly in cool, wet weather. White mold may grow on the underside of a fresh lesion.",
+    "signs": ["Large brown or olive blotches", "Water-soaked edge on a new lesion", "White growth underneath in humidity", "Brown rot on fruit"],
+    "next": "This disease spreads fast. A suspected case should be checked promptly, and infected plants should not be composted in a home garden."
+  },
+  "Tomato — Leaf Mold": {
+    "kind": "disease",
+    "cause": "The fungus Passalora fulva.",
+    "summary": "Leaf mold is common in humid greenhouses. The upper leaf turns yellow in patches, and the underside grows olive-green or gray mold.",
+    "signs": ["Yellow patches on the upper surface", "Olive or gray velvety mold underneath", "Leaves that curl and dry"],
+    "next": "Lower the humidity and increase air movement. The mold on the underside is the sign that separates it from nutrient yellowing."
+  },
+  "Tomato — Septoria leaf spot": {
+    "kind": "disease",
+    "cause": "The fungus Septoria lycopersici.",
+    "summary": "Septoria makes many small spots with dark margins and pale centers. It usually begins on the lower leaves and moves up.",
+    "signs": ["Numerous small round spots", "A dark border and a gray or white center", "Tiny black dots in the center of older spots"],
+    "next": "The spots are smaller and more numerous than early blight, and they lack the large target rings."
+  },
+  "Tomato — Spider mites Two-spotted spider mite": {
+    "kind": "pest",
+    "cause": "The two-spotted spider mite, Tetranychus urticae. This class is a pest injury, not a fungus.",
+    "summary": "Spider mites suck sap from the leaf. The leaf looks stippled or bronzed, and fine webbing may appear on the underside when the population is high.",
+    "signs": ["Tiny pale speckles", "Bronzing or a dusty look", "Fine silk on the underside", "Mites that move if the leaf is tapped over white paper"],
+    "next": "Mites increase in hot, dry conditions. Check the underside of the leaf. A fungus spray will not control them."
+  },
+  "Tomato — Target Spot": {
+    "kind": "disease",
+    "cause": "The fungus Corynespora cassiicola.",
+    "summary": "Target spot makes brown lesions with concentric rings on tomato leaves. Spots can also form on stems and fruit.",
+    "signs": ["Brown spots with rings", "Spots that range from small to more than a centimeter", "Yellowing and drop of affected leaves"],
+    "next": "The rings resemble early blight. Target spot is more common in warm, humid plantings and can start on younger leaves."
+  },
+  "Tomato — Tomato Yellow Leaf Curl Virus": {
+    "kind": "disease",
+    "cause": "Tomato yellow leaf curl virus, spread by whiteflies.",
+    "summary": "This virus stunts the plant and curls the leaves upward. New leaves are small, yellow at the margins, and crumpled.",
+    "signs": ["Upward curling", "Yellow leaf edges", "Small, thick leaves", "A plant that stops growing"],
+    "next": "Controlling whiteflies and removing infected plants limits spread. The virus is not cured by a fungicide."
+  },
+  "Tomato — Tomato mosaic virus": {
+    "kind": "disease",
+    "cause": "Tomato mosaic virus. It spreads on hands, tools, and infected seed.",
+    "summary": "Mosaic virus mottles the leaf light and dark green and can distort the leaf shape. Fruit may ripen unevenly.",
+    "signs": ["Light and dark green mosaic", "Leaves that are narrow or twisted", "Uneven ripening on fruit"],
+    "next": "Wash hands and tools, especially after tobacco, because a related virus is common on tobacco. Infected plants are usually removed."
+  },
+  "Tomato (healthy)": {
+    "kind": "healthy",
+    "cause": "No disease pattern was the model's top class.",
+    "summary": "The photograph is classified as a healthy tomato leaf.",
+    "signs": ["Even green color", "No spots, mold, stippling, or strong upward curl"],
+    "next": "Tomato has many diseases that look alike. Recheck the underside of the leaf and the lower canopy after rain."
+  }
+}

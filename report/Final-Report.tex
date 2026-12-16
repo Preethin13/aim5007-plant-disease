@@ -1,0 +1,253 @@
+\documentclass[conference]{IEEEtran}
+\makeatletter
+\def\ps@headings{%
+\def\@oddhead{\mbox{}\scriptsize\rightmark \hfil \thepage}%
+\def\@evenhead{\scriptsize\thepage \hfil \leftmark\mbox{}}%
+\def\@oddfoot{}%
+\def\@evenfoot{}}
+\makeatother
+\pagestyle{empty}
+\usepackage{url}
+\usepackage{graphicx,subfigure}
+\usepackage{epstopdf}
+\usepackage{amsmath}
+\usepackage{algorithm}
+\usepackage{algpseudocode}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{amsthm}
+\usepackage{epsfig}
+\newtheorem{theorem}{Theorem}
+\renewcommand{\algorithmicrequire}{\textbf{Input:}}
+\renewcommand{\algorithmicensure}{\textbf{Output:}}
+\usepackage{amsfonts}
+\newtheorem{mydef}{Definition}[section]
+\usepackage{multirow}
+\usepackage{color}
+\usepackage{array}
+\usepackage{listings}
+\usepackage{hyperref}
+\usepackage[underline=true]{pgf-umlsd}
+\newcommand{\tabincell}[2]
+{\begin{tabular}
+		{@{}#1@{}}#2\end{tabular}}
+\usepackage{setspace}
+\renewcommand{\labelitemi}{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\hyphenation{op-tical net-works semi-conduc-tor}
+
+\lstset{
+  basicstyle=\ttfamily\scriptsize,
+  breaklines=true,
+  columns=fullflexible,
+  frame=single,
+  aboveskip=4pt,
+  belowskip=4pt
+}
+
+\begin{document}
+
+\title{Plant Disease Classification from Leaf Images:\\
+Transfer Learning, Ablations, and a Field Test}
+
+\author{\IEEEauthorblockN{Preethi Nanjunda Swamy}
+\IEEEauthorblockA{\textit{AIM 5007, Neural Networks and Deep Learning}\\
+Individual project}}
+
+\maketitle
+
+\begin{abstract}
+This project classifies one color photograph of a leaf into one of 38 classes from the PlantVillage dataset: a crop--disease pair, or a healthy leaf. The laboratory target is at least 98\% test accuracy, reported with macro-F1. Three models are compared under a leaf-grouped split that keeps every photo of a leaf in one split: a four-block convolutional network trained from scratch, ImageNet ResNet-50, and ImageNet EfficientNet-B0. Over three seeds, EfficientNet-B0 reaches $99.24 \pm 0.13\%$ accuracy and $98.96 \pm 0.13\%$ macro-F1, matching ResNet-50 with about one sixth of the parameters. Ablations show that ImageNet initialization, fine-tuning the full network, and the full training set are what clear the target. Grad-CAM places 83\% of its highlight on the leaf in laboratory photos. On held-out PlantDoc field photographs the same model reaches 27.54\%, and stronger augmentation raises that to 34.18\% while laboratory accuracy stays above 98\%.
+\end{abstract}
+
+\section{Introduction}
+Farmers and gardeners often need a first reading of a diseased leaf before a pathologist is available. The task here is narrower than a field diagnosis. Given one color photograph of a single leaf, the model must choose one of 38 classes covering 14 crops. Each class is either a named disease of that crop or a healthy leaf. The course target on the laboratory test set is at least 98\% accuracy. Macro-F1 is reported beside accuracy so that a rare class counts as much as a common one.
+
+The images come from the PlantVillage color collection \cite{hughes2015,mohanty2016}. It contains 54,305 laboratory photographs. Many leaves were photographed more than once, so a random image split would let a near-copy of a training leaf appear in the test set. This project therefore splits by leaf. About 70\% of the leaves are used for training, 10\% for validation, and 20\% for test. The test leaves are never used to choose a checkpoint.
+
+Three convolutional networks are trained. A four-block network starts from random weights and shows what can be learned from these images alone. ResNet-50 \cite{he2016} and EfficientNet-B0 \cite{tan2019} start from ImageNet \cite{deng2009} and are then fine-tuned. EfficientNet-B0 is the model recommended by the experiments: its three-seed laboratory accuracy is $99.24 \pm 0.13\%$, against $99.17 \pm 0.18\%$ for ResNet-50 and $88.35 \pm 1.31\%$ for the scratch network. The same EfficientNet has 4.06 million parameters, compared with 23.59 million in ResNet-50.
+
+The rest of the study asks why that score appears and how far it travels. One-factor ablations on EfficientNet-B0 vary pretraining, how much of the network is fine-tuned, augmentation, class weights, and the number of training images. Grad-CAM \cite{selvaraju2017} checks whether the highlighted pixels lie on the leaf. PlantDoc \cite{singh2020} supplies an external field test that the models never train on. High laboratory accuracy does not carry over unchanged. Stronger augmentation raises PlantDoc accuracy from 27.54\% to 34.18\% and keeps the laboratory score above the 98\% target.
+
+Relative to earlier PlantVillage benchmarks, the contribution is the evaluation protocol rather than a new architecture. The split blocks duplicate leaves, every headline number is a mean over three seeds, and the ablations separate the choices that produce the laboratory score from the choice that helps on field photographs.
+
+\section{Related Work}
+Work on image-based plant disease recognition falls into four groups: laboratory convolutional benchmarks, transfer learning, visual explanations, and field datasets.
+
+The standard laboratory benchmark is PlantVillage. Hughes and Salath\'e released the images so that mobile diagnostic models could be trained and compared \cite{hughes2015}. Mohanty, Hughes, and Salath\'e then trained AlexNet and GoogLeNet and reported 99.35\% accuracy when the held-out images came from the same laboratory distribution \cite{mohanty2016}. They also showed that accuracy fell sharply when the test photographs were taken under different conditions. That pair of results is the starting point for this project: a model can look solved on clean leaves and still fail on field leaves. Ferentinos compared several deep models on an expanded set of laboratory leaf images and likewise reported accuracy above 99\% on a held-out laboratory portion \cite{ferentinos2018}. Those numbers are not directly comparable to the numbers in this report, because the splits, class lists, and training recipes differ. They do establish that a deep network can memorize the laboratory appearance of these diseases.
+
+A second line of work replaces a network trained from scratch with an ImageNet model whose weights are fine-tuned. Residual networks made very deep models trainable by adding skip connections \cite{he2016}. EfficientNet then chose depth, width, and resolution together so that a smaller network could match a larger one \cite{tan2019}. Too et al.\ compared fine-tuned ImageNet models for plant disease identification and found that the pretrained models were strong on this kind of leaf photograph \cite{too2019}. That comparison motivates the design here. The scratch CNN measures the value of pretraining. ResNet-50 is the large pretrained baseline. EfficientNet-B0 asks whether the same accuracy is available in a smaller network.
+
+Explanations are a third line. Grad-CAM forms a heatmap by weighting the last convolutional feature maps with the gradients of the predicted class \cite{selvaraju2017}. On laboratory leaf photos the background is often a plain gray or black card. A model can then score well by using the background or the leaf outline rather than the lesion. A Grad-CAM map that falls on the leaf is evidence against that particular shortcut. It does not, by itself, prove that the model has found the lesion.
+
+The fourth line builds datasets that look more like the field. PlantDoc collects internet and field photographs of diseased leaves and is much smaller and less controlled than PlantVillage \cite{singh2020}. It is used here only as a test set. Training on it would mix the laboratory result with a second data source and would overfit a few hundred images. The related-work lesson is that laboratory accuracy and field accuracy answer different questions, so this project reports both.
+
+\section{Your Solution}
+
+\subsection{Description of Dataset}
+The training, validation, and test images are the PlantVillage color subset \cite{hughes2015,mohanty2016}. There are 54,305 images, 38 classes, and 14 crops. Class size is uneven. The smallest class, healthy potato, has 152 images. The largest, citrus greening (spelled Haunglongbing in the dataset), has 5,507. Blueberry, raspberry, and soybean appear only as a healthy class. Orange and squash appear only as a diseased class. Figure~\ref{fig:samples} shows one leaf from each class. Figure~\ref{fig:balance} shows the class counts. The plain background and the repeated framing are visible in the samples: these are controlled photographs, not canopy photos.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{../outputs/eda/sample_grid.png}
+\caption{One example from each of the 38 PlantVillage classes. Backgrounds are mostly uniform, and some leaves were photographed more than once.}
+\label{fig:samples}
+\end{figure}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{../outputs/eda/class_balance.png}
+\caption{Images per class. The training loss is weighted so that the small classes are not ignored.}
+\label{fig:balance}
+\end{figure}
+
+Two properties of the raw files would distort a naive split. First, the same leaf often has several frames, including files marked as copies. Putting those frames on both sides of a random split leaks the leaf into the test score. Second, there are no tabular missing values to impute, but a few files are truncated or, on the PlantDoc side, collide under a case-insensitive filesystem. Truncated images are still opened when the decoder can read them. PlantDoc filenames that differ only by case cannot all be stored on the Mac used for this project, so the field test uses the files that remain readable.
+
+Preprocessing is organized around the leaf, not around individual pixels. The published PlantVillage train and test lists are kept, and a leaf map groups frames of the same leaf. Ten percent of the training leaves are held out for validation, which produces an approximate 70/10/20 image split: 37,853 training images (13,930 leaves), 5,514 validation images (2,033 leaves), and 10,938 test images (4,052 leaves). All 38 classes appear in every split. A leaf never appears in two splits, and the test split is never used to pick a checkpoint.
+
+Each image is then turned into the tensor the network expects. At evaluation the short side is resized to 256 pixels and a $224 \times 224$ center crop is taken. Pixel values are scaled to $[0,1]$ and normalized with the ImageNet mean and standard deviation, $(0.485, 0.456, 0.406)$ and $(0.229, 0.224, 0.225)$, because the pretrained models were trained with those statistics. During ordinary training the center crop is replaced by a random resized crop with scale 0.7 to 1, horizontal and vertical flips, a rotation of up to 20 degrees, and a small color jitter. A stronger recipe, used only in one ablation, widens the crop scale to 0.5--1, the rotation to 40 degrees, and the color jitter, and it adds random erasing with probability 0.25. The training loss is weighted by inverse class frequency so the potato class is not drowned by citrus greening.
+
+PlantDoc is not mixed into this split. The official PlantDoc test folders are mapped onto the 38 PlantVillage names. After unreadable and case-colliding files are dropped, 236 images remain and 27 of the 28 mapped classes are present. A prediction that falls outside the mapped classes is counted as wrong. The models are not trained or selected on these images.
+
+\subsection{Your Methodology}
+The input is a single RGB leaf and the output is one of 38 logits. A softmax turns the logits into a distribution, and the class with the largest probability is the prediction. Cross-entropy is the training loss. This is the appropriate setup because the classes are mutually exclusive and the signal is spatial: lesions, pustules, and color changes are local patterns on the leaf.
+
+The scratch model is a four-block convolutional network. Each block is a $3 \times 3$ convolution, batch normalization, a ReLU, and $2 \times 2$ max-pooling. The channel widths are 32, 64, 128, and 256. Global average pooling reduces the last map to a vector, dropout with rate 0.3 follows, and a linear layer produces 38 logits. The network has 398,662 parameters. It is appropriate as a controlled baseline. It has enough capacity to learn edges and spots from these images, and it has no ImageNet features, so any gap between it and the pretrained models can be attributed to initialization and architecture rather than to a different dataset.
+
+ResNet-50 is appropriate because residual blocks train a deep stack of texture filters, and the ImageNet initialization already contains edges, colors, and simple object parts that transfer to leaves \cite{he2016,deng2009}. The ImageNet classifier is replaced by dropout and a linear layer of 38 outputs. The full network has 23,585,894 parameters. EfficientNet-B0 uses the same replacement on a network that was designed to reach similar accuracy with fewer parameters \cite{tan2019}. It has 4,056,226 parameters. If the two pretrained models tie, EfficientNet-B0 is the better deployed model because it is smaller.
+
+Transfer learning uses two phases. For one epoch only the new classifier is trained, at learning rate $10^{-3}$, so the randomly initialized layer does not immediately distort the pretrained filters. Then the whole network, or a chosen subset of it, is fine-tuned at learning rate $10^{-4}$ for up to three epochs. The optimizer is AdamW with weight decay $10^{-4}$ \cite{loshchilov2019}. The learning rate follows a cosine schedule down to one fiftieth of its starting value. Gradients are clipped to norm 1. The scratch network uses the same optimizer for six epochs at learning rate $10^{-3}$, with early stopping patience of four epochs. The batch size is 32.
+
+The checkpoint is the epoch with the highest validation macro-F1, not the highest accuracy. Accuracy would let a model that ignores a small class still look strong. After that choice, the PlantVillage test set is scored once. The whole comparison is repeated with seeds 42, 7, and 123. The split stays fixed. The seeds change the initial classifier weights and the minibatch order. Reported numbers are the mean and the sample standard deviation across the three seeds.
+
+Grad-CAM is applied to EfficientNet-B0. The target is the last convolutional stage. The map is the ReLU of the feature maps weighted by the average gradient of the predicted class \cite{selvaraju2017}. Leaf attention is the share of that map that falls off the plain background. It is a check for shortcut learning on laboratory cards, not a lesion detector.
+
+\subsection{Implementation Details}
+The code is a Python package, \texttt{plant\_disease}, with separate modules for labels, the leaf-grouped data, the three models, the training loop, metrics, Grad-CAM, the PlantDoc evaluation, and the three-seed summary. Training was run on an Apple M4 MacBook Air with 16\,GB of memory, using the Metal Performance Shaders (MPS) backend. The saved metrics, confusion matrices, and summary figures are in \texttt{outputs/}. The file \texttt{outputs/final/summary.json} is the source of every mean in this report, so the numbers can be checked without retraining.
+
+Several failures changed the implementation. The first was leakage. An image-wise random split would have placed two photos of one leaf on opposite sides of the cut, and the test accuracy would have measured memorization of that leaf. The loader therefore assigns an identifier from the leaf map and keeps every frame of that identifier in one split. Validation leaves are taken only from the original training side, so model selection cannot peek at the official test set.
+
+The second issue was class imbalance. A uniform loss made the gradient proportional to the number of images, so citrus greening could dominate healthy potato. The loss weight for a class is proportional to the inverse of its training count and is normalized to have mean one. The later ablation shows that removing these weights leaves accuracy at 99.24\% and changes macro-F1 only in the second decimal. The weights were kept because they match the decision to score macro-F1, and they do not hurt the large classes.
+
+The third issue was the hardware. Channels-last layout and automatic mixed precision were tried on MPS and were slower than ordinary float32, so neither is used. A batch size of 96 exhausted memory. Batch size 32 is the setting that completed every final run. Data-loader workers are seeded in a module-level function. Seeding them from an interactive session had made the workers fail to start, and a worker that drew its own unseeded crops would have made the three seeds incomparable.
+
+The fourth issue was the software environment. scikit-learn and SciPy did not import in the project interpreter, so accuracy, macro-F1, and the confusion matrix could not be taken from those libraries. They are computed with NumPy from the saved predictions. That keeps the reported metrics independent of a package that the machine could not run.
+
+The fifth issue was Grad-CAM itself. EfficientNet uses an in-place SiLU. A forward hook that stored the activation tensor later read a tensor that the activation had already overwritten, and the heatmap was nonsense. The hook now clones the activation and the gradient before the in-place update:
+
+\begin{lstlisting}
+# EfficientNet SiLU is inplace and would overwrite the map.
+self.activations = output.detach().clone()
+self.gradients = grad_output[0].detach().clone()
+\end{lstlisting}
+
+The sixth issue was how the training choices were confounded. An early high score could have been credited to augmentation, to class weights, or to pretraining without evidence. The final stage therefore changes one factor at a time on EfficientNet-B0 and repeats each setting over the same three seeds. Table~\ref{tab:ablation} is that debugging record. Removing ImageNet initialization drops accuracy from 99.24\% to 95.22\%. Training only the new classifier reaches 91.20\%. Training the last stage reaches 96.41\%. Fine-tuning the full network is what clears 98\% with a margin. Capping training at 50 images per class drops accuracy to 89.38\%. At 200 images per class it recovers to 97.22\%. The full training set reaches 99.24\%. Mild augmentation is not the source of the laboratory score: turning it off raises laboratory accuracy slightly, to 99.48\%. The score is therefore carried by pretraining, by full fine-tuning, and by the number of training leaves.
+
+The field result required a different response. The laboratory recipe was left unchanged for the main comparison, because changing it would have mixed two questions. A separate ablation then strengthened augmentation. Laboratory accuracy stayed at $98.95 \pm 0.08\%$, still above the target, and PlantDoc accuracy rose from $27.54 \pm 1.47\%$ to $34.18 \pm 1.71\%$. That is the performance change this project can actually claim on field photographs.
+
+Most of the Python was drafted with an AI coding assistant and then revised against these runs. The technical choices were specified by the author: the 38-class task, the 98\% target, the three architectures, the leaf-grouped split, class-weighted loss, checkpointing by validation macro-F1, the ablation factors, Grad-CAM, the PlantDoc test, and the three-seed summary. When a run failed or a metric moved, the author asked for a specific correction. The examples above are those corrections: drop channels-last and mixed precision after they slowed MPS, keep the batch at 32 after the larger batch exhausted memory, compute metrics in NumPy after scikit-learn failed to import, clone in-place activations so Grad-CAM was valid, and add the stronger-augmentation run after the field accuracy came back near 28\%. The assistant wrote the code for those directions. The author checked \texttt{outputs/final/summary.json} before the numbers were copied into this report. The directions given to the assistant are saved in \texttt{prompts/author\_directions.md}.
+
+\subsection{Comparison}
+Table~\ref{tab:main} compares the three models on the same leaf-grouped test set. Both pretrained models meet the 98\% target. EfficientNet-B0 is the preferred model because it matches ResNet-50 and uses 4.06 million parameters instead of 23.59 million. The scratch network, at 88.35\%, shows the value of ImageNet initialization on this dataset. Its standard deviation is also larger, 1.31 points against 0.13 for EfficientNet-B0, so the pretrained result is the more stable one. Figure~\ref{fig:main} shows the same comparison.
+
+\begin{table}[t]
+\caption{PlantVillage test performance. Mean $\pm$ sample standard deviation over seeds 42, 7, and 123.}
+\label{tab:main}
+\centering
+\scriptsize
+\begin{tabular}{|l|c|c|c|}
+\hline
+Model & Params & Accuracy (\%) & Macro-F1 (\%) \\
+\hline
+CNN from scratch & 0.40M & $88.35 \pm 1.31$ & $86.15 \pm 1.47$ \\
+ResNet-50 & 23.59M & $99.17 \pm 0.18$ & $98.97 \pm 0.17$ \\
+EfficientNet-B0 & 4.06M & $99.24 \pm 0.13$ & $98.96 \pm 0.13$ \\
+\hline
+\end{tabular}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{../outputs/final/main_accuracy.png}
+\caption{Laboratory accuracy of the three models. Error bars are the standard deviation across three seeds.}
+\label{fig:main}
+\end{figure}
+
+\begin{table}[t]
+\caption{EfficientNet-B0 ablations on the PlantVillage test set. Each row changes one factor. Mean $\pm$ standard deviation over three seeds.}
+\label{tab:ablation}
+\centering
+\scriptsize
+\begin{tabular}{|l|c|c|}
+\hline
+Setting & Accuracy (\%) & Macro-F1 (\%) \\
+\hline
+ImageNet, full fine-tune & $99.24 \pm 0.13$ & $98.96 \pm 0.13$ \\
+No pretraining & $95.22 \pm 0.51$ & $94.14 \pm 0.61$ \\
+No augmentation & $99.48 \pm 0.06$ & $99.27 \pm 0.08$ \\
+No class weights & $99.24 \pm 0.13$ & $98.91 \pm 0.13$ \\
+Classifier only & $91.20 \pm 0.18$ & $88.78 \pm 0.34$ \\
+Last stage only & $96.41 \pm 0.12$ & $95.51 \pm 0.11$ \\
+At most 50 images/class & $89.38 \pm 0.46$ & $86.28 \pm 0.54$ \\
+At most 200 images/class & $97.22 \pm 0.14$ & $96.54 \pm 0.07$ \\
+Stronger augmentation & $98.95 \pm 0.08$ & $98.61 \pm 0.09$ \\
+\hline
+\end{tabular}
+\end{table}
+
+The ablation table explains the ranking in Table~\ref{tab:main}. The scratch CNN is behind because it lacks ImageNet features, and the same gap appears when EfficientNet-B0 itself is trained from scratch (95.22\%). ResNet-50 and EfficientNet-B0 tie because both receive those features and both are fully fine-tuned. Freezing either network at the classifier would have left it near 91\%, which is worse than the scratch CNN's 88\% only in the sense that a frozen pretrained classifier is a different and weaker use of the same images. Full fine-tuning is the fair comparison, and under that comparison the smaller network wins on efficiency.
+
+On the seed-42 EfficientNet-B0 run, the remaining laboratory mistakes are mostly inside one crop. The largest confusion is corn gray leaf spot with northern leaf blight (11 images one way and 8 the other). Tomato leaf mold, target spot, septoria, and early blight form the next group. These diseases share spots and rings, so the residual errors are biologically plausible rather than confusions between unrelated crops.
+
+Grad-CAM was measured on 50 laboratory test images, one per class plus additional errors. The mean share of the heatmap on the leaf is 83.0\%. On the 38 correct predictions in that sample it is 84.9\%, and on the 12 incorrect predictions it is 77.2\%. The model is attending to the leaf in these plain-background photos. The check is weak evidence about lesions, because a highlight can cover the whole leaf and still ignore the spot.
+
+\begin{table}[t]
+\caption{PlantDoc field accuracy. The models were not trained on these 236 images. Mean $\pm$ standard deviation over three seeds.}
+\label{tab:field}
+\centering
+\scriptsize
+\begin{tabular}{|l|c|c|}
+\hline
+Model & Accuracy (\%) & Macro-F1 (\%) \\
+\hline
+CNN from scratch & $9.60 \pm 0.49$ & $9.55 \pm 0.84$ \\
+ResNet-50 & $33.76 \pm 2.98$ & $31.49 \pm 4.01$ \\
+EfficientNet-B0 & $27.54 \pm 1.47$ & $26.12 \pm 1.60$ \\
+EfficientNet-B0, stronger aug. & $34.18 \pm 1.71$ & $32.33 \pm 1.64$ \\
+\hline
+\end{tabular}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{../outputs/final/plantdoc.png}
+\caption{Laboratory accuracy against PlantDoc field accuracy. The field bars are much shorter for every model.}
+\label{fig:field}
+\end{figure}
+
+Table~\ref{tab:field} and Figure~\ref{fig:field} place the laboratory result next to PlantDoc. Every model drops. The scratch network falls to about 10\%. ResNet-50 holds 33.76\%. Standard EfficientNet-B0 holds 27.54\%. With the stronger augmentation, EfficientNet-B0 reaches 34.18\% and matches ResNet-50's field accuracy while remaining the smaller network. The laboratory score of that augmented model is still 98.95\%.
+
+Mohanty et al.\ reported 99.35\% on a PlantVillage held-out split and a large drop on photographs from other conditions \cite{mohanty2016}. Ferentinos likewise reported laboratory accuracy above 99\% \cite{ferentinos2018}. This project's 99.24\% sits in that same laboratory range. It should not be read as an improvement on those papers. Their splits are not leaf-grouped in the way used here, and their architectures and class lists differ. The agreement that matters is the qualitative one: a convolutional model can exceed 98\% on PlantVillage and still lose most of that accuracy on field images. The new measurement in this project is the controlled gain from stronger augmentation, 6.6 points on PlantDoc, bought without giving up the laboratory target.
+
+\section{Future Directions}
+Six to twelve more months would be spent on the field gap, not on another point of laboratory accuracy. The laboratory target is already met, and the ablation shows that further laboratory tricks are not where the errors are.
+
+The first experiment would be a small, carefully separated field training set. PlantDoc's training images exist, but this project refused to train on them so that the field number would stay an untouched test. With more time, a portion of PlantDoc and any additional extension-service photographs would become a field training split, with a second field set held out. The EfficientNet-B0 laboratory checkpoint would be the initialization. The risk is overfitting a few hundred field images, so the run would use the stronger augmentation already measured here, a low learning rate, and early stopping on field validation macro-F1.
+
+The second experiment would supervise the lesion rather than the whole leaf. Grad-CAM currently says only that the highlight is on the leaf. Bounding boxes or lesion masks, even on a subset of classes, would allow a model to be penalized for attending to the background or the leaf edge. That is a more direct test of shortcut learning than the border-median used now.
+
+The third experiment would change the decision, not just the backbone. Many of the remaining laboratory errors are pairs of diseases on the same crop. A two-stage classifier could first predict the crop, which these models already do reliably, and then predict the disease inside that crop. The corn gray-leaf-spot versus northern-leaf-blight pair is the first place to test that idea. Calibration would be reported beside accuracy, so a low-confidence field prediction could be handed to a person instead of being forced into one of the 38 names.
+
+A vision transformer is a reasonable later backbone, but only after the field split exists. Replacing EfficientNet-B0 on PlantVillage alone would likely reproduce the 99\% laboratory number at higher cost. The architecture is no longer the limiting factor. The photographs are.
+
+\section{Conclusion}
+The laboratory problem is solved to the stated target. EfficientNet-B0, initialized from ImageNet and fully fine-tuned, reaches $99.24 \pm 0.13\%$ accuracy and $98.96 \pm 0.13\%$ macro-F1 on leaf-grouped PlantVillage test images. It matches ResNet-50 and uses about one sixth of the parameters. A four-block network trained from scratch reaches 88.35\% and does not meet the target. The ablations agree: pretraining, full fine-tuning, and the full training set are the techniques that produce the 99\% score. Class weighting and mild augmentation are not.
+
+Grad-CAM puts 83\% of its mass on the leaf in the laboratory sample, which fits a model that is reading the plant rather than the card behind it. The field problem is only partly addressed. On 236 PlantDoc images the standard EfficientNet-B0 falls to 27.54\%. Stronger augmentation raises that to 34.18\% and keeps laboratory accuracy at 98.95\%. That is the better field setting of the models trained here, and it matches the larger ResNet-50. It is not yet a field diagnosis.
+
+EfficientNet-B0 with ImageNet initialization and full fine-tuning is the suitable model for the laboratory task. For field photographs, the same architecture with the stronger augmentation is the suitable starting point, and the next gain has to come from field images and a finer label than a single leaf class.
+
+\bibliographystyle{IEEEtran}
+\bibliography{references}
+
+\end{document}

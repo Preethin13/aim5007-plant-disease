@@ -1,0 +1,17 @@
+device mps  model CNN from scratch
+train 37853  val batches will use the held-out leaves  test 10938  pretrained False  class weights True  augment True
+parameters 398,662  class-weight range 0.26–9.58
+trainable parameters 398,662
+baseline epoch 1/6  train loss 1.8221 acc 0.508  val loss 1.2102 acc 0.649 macroF1 0.580  67 img/s
+  saved best checkpoint (val macro-F1 0.5801)
+baseline epoch 2/6  train loss 1.0326 acc 0.692  val loss 0.9131 acc 0.706 macroF1 0.653  78 img/s
+  saved best checkpoint (val macro-F1 0.6529)
+baseline epoch 3/6  train loss 0.7394 acc 0.770  val loss 0.7253 acc 0.774 macroF1 0.733  81 img/s
+  saved best checkpoint (val macro-F1 0.7331)
+baseline epoch 4/6  train loss 0.5839 acc 0.818  val loss 0.4987 acc 0.841 macroF1 0.813  86 img/s
+  saved best checkpoint (val macro-F1 0.8132)
+baseline epoch 5/6  train loss 0.4717 acc 0.851  val loss 0.4249 acc 0.867 macroF1 0.840  139 img/s
+  saved best checkpoint (val macro-F1 0.8405)
+baseline epoch 6/6  train loss 0.4059 acc 0.873  val loss 0.3466 acc 0.896 macroF1 0.878  138 img/s
+  saved best checkpoint (val macro-F1 0.8776)
+TEST accuracy 0.8971  macro-F1 0.8770  (checkpoint chosen by validation macro-F1, test scored once)

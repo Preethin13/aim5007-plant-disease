@@ -1,0 +1,779 @@
+{
+  "seeds": [
+    42,
+    7,
+    123
+  ],
+  "main": {
+    "baseline": {
+      "accuracy": {
+        "values": [
+          0.8971475589687329,
+          0.8823368074602304,
+          0.8710001828487841
+        ],
+        "mean": 0.8834948497592491,
+        "std": 0.01311209807636651,
+        "n": 3
+      },
+      "macro_f1": {
+        "values": [
+          0.8769675894627194,
+          0.8597514598192287,
+          0.8477700768754302
+        ],
+        "mean": 0.8614963753857928,
+        "std": 0.014676758261688985,
+        "n": 3
+      },
+      "label": "CNN from scratch",
+      "plantdoc": {
+        "images": 236,
+        "classes": 27,
+        "accuracy": {
+          "values": [
+            0.1016949152542373,
+            0.09322033898305085,
+            0.09322033898305085
+          ],
+          "mean": 0.096045197740113,
+          "std": 0.004892798891437509,
+          "n": 3
+        },
+        "macro_f1": {
+          "values": [
+            0.10514368437073751,
+            0.09136760678840515,
+            0.0899575329293266
+          ],
+          "mean": 0.09548960802948976,
+          "std": 0.008390349788536469,
+          "n": 3
+        }
+      }
+    },
+    "resnet50": {
+      "accuracy": {
+        "values": [
+          0.9925031998537209,
+          0.9896690437008594,
+          0.99296032181386
+        ],
+        "mean": 0.9917108551228134,
+        "std": 0.0017829709851051407,
+        "n": 3
+      },
+      "macro_f1": {
+        "values": [
+          0.9904991955181238,
+          0.9877191487512014,
+          0.9908954227216394
+        ],
+        "mean": 0.9897045889969882,
+        "std": 0.0017308173578959836,
+        "n": 3
+      },
+      "label": "ResNet-50",
+      "plantdoc": {
+        "images": 236,
+        "classes": 27,
+        "accuracy": {
+          "values": [
+            0.3347457627118644,
+            0.3686440677966102,
+            0.3093220338983051
+          ],
+          "mean": 0.3375706214689265,
+          "std": 0.029761733765120736,
+          "n": 3
+        },
+        "macro_f1": {
+          "values": [
+            0.3172379734945588,
+            0.3538366074408109,
+            0.2736423310731203
+          ],
+          "mean": 0.31490563733616334,
+          "std": 0.040147980453582026,
+          "n": 3
+        }
+      }
+    },
+    "efficientnet_b0": {
+      "accuracy": {
+        "values": [
+          0.9936917169500823,
+          0.9911318339733041,
+          0.9925031998537209
+        ],
+        "mean": 0.9924422502590358,
+        "std": 0.0012810294116525794,
+        "n": 3
+      },
+      "macro_f1": {
+        "values": [
+          0.9908941575110225,
+          0.9882809152105573,
+          0.9895552056946608
+        ],
+        "mean": 0.9895767594720802,
+        "std": 0.0013067544735817732,
+        "n": 3
+      },
+      "label": "EfficientNet-B0",
+      "plantdoc": {
+        "images": 236,
+        "classes": 27,
+        "accuracy": {
+          "values": [
+            0.2838983050847458,
+            0.2838983050847458,
+            0.2584745762711864
+          ],
+          "mean": 0.2754237288135593,
+          "std": 0.014678396674312545,
+          "n": 3
+        },
+        "macro_f1": {
+          "values": [
+            0.27802646941031534,
+            0.25919587952485834,
+            0.24627156200283035
+          ],
+          "mean": 0.26116463697933473,
+          "std": 0.015968736347952,
+          "n": 3
+        }
+      }
+    }
+  },
+  "ablations": [
+    {
+      "accuracy": {
+        "values": [
+          0.9936917169500823,
+          0.9911318339733041,
+          0.9925031998537209
+        ],
+        "mean": 0.9924422502590358,
+        "std": 0.0012810294116525794,
+        "n": 3
+      },
+      "macro_f1": {
+        "values": [
+          0.9908941575110225,
+          0.9882809152105573,
+          0.9895552056946608
+        ],
+        "mean": 0.9895767594720802,
+        "std": 0.0013067544735817732,
+        "n": 3
+      },
+      "name": "pretrained",
+      "label": "ImageNet, full fine-tune"
+    },
+    {
+      "accuracy": {
+        "values": [
+          0.9544706527701591,
+          0.9463338818796855,
+          0.9558420186505759
+        ],
+        "mean": 0.9522155177668069,
+        "std": 0.005139590608793489,
+        "n": 3
+      },
+      "macro_f1": {
+        "values": [
+          0.9446055729537404,
+          0.9343775268420008,
+          0.9453482776191391
+        ],
+        "mean": 0.9414437924716269,
+        "std": 0.006130822539947306,
+        "n": 3
+      },
+      "name": "scratch",
+      "label": "No pretraining"
+    },
+    {
+      "accuracy": {
+        "values": [
+          0.9950630828304992,
+          0.9941488389102212,
+          0.9953373560065826
+        ],
+        "mean": 0.9948497592491009,
+        "std": 0.0006223129718005402,
+        "n": 3
+      },
+      "macro_f1": {
+        "values": [
+          0.9927340566266665,
+          0.991860312711295,
+          0.9934122355784749
+        ],
+        "mean": 0.9926688683054788,
+        "std": 0.0007780123934317461,
+        "n": 3
+      },
+      "name": "noaug",
+      "label": "No augmentation"
+    },
+    {
+      "accuracy": {
+        "values": [
+          0.9938745657341379,
+          0.9914061071493875,
+          0.992046077893582
+        ],
+        "mean": 0.9924422502590358,
+        "std": 0.0012810294116525783,
+        "n": 3
+      },
+      "macro_f1": {
+        "values": [
+          0.9905757661297265,
+          0.9882572284973619,
+          0.9884991877930853
+        ],
+        "mean": 0.9891107274733913,
+        "std": 0.0012745155054428683,
+        "n": 3
+      },
+      "name": "noweight",
+      "label": "No class weights"
+    },
+    {
+      "accuracy": {
+        "values": [
+          0.9136039495337356,
+          0.9100383982446517,
+          0.9124154324373743
+        ],
+        "mean": 0.9120192600719207,
+        "std": 0.0018154898529415817,
+        "n": 3
+      },
+      "macro_f1": {
+        "values": [
+          0.8896945117935764,
+          0.8838458466445908,
+          0.8897146671773652
+        ],
+        "mean": 0.8877516752051774,
+        "std": 0.0033825617686001003,
+        "n": 3
+      },
+      "name": "head",
+      "label": "Classifier only"
+    },
+    {
+      "accuracy": {
+        "values": [
+          0.9647101846772719,
+          0.9627902724446883,
+          0.9648930334613275
+        ],
+        "mean": 0.9641311635277625,
+        "std": 0.0011648390841479796,
+        "n": 3
+      },
+      "macro_f1": {
+        "values": [
+          0.9547315776123708,
+          0.9542392503895741,
+          0.9563684574123595
+        ],
+        "mean": 0.9551130951381014,
+        "std": 0.0011146960811357588,
+        "n": 3
+      },
+      "name": "last",
+      "label": "Last stage only"
+    },
+    {
+      "accuracy": {
+        "values": [
+          0.8966904370085939,
+          0.8885536661181204,
+          0.8962333150484549
+        ],
+        "mean": 0.8938258060583898,
+        "std": 0.004571524339205449,
+        "n": 3
+      },
+      "macro_f1": {
+        "values": [
+          0.8650962075192098,
+          0.8566455625184934,
+          0.8666647154492485
+        ],
+        "mean": 0.8628021618289838,
+        "std": 0.005389140987587668,
+        "n": 3
+      },
+      "name": "n50",
+      "label": "At most 50 training images per class"
+    },
+    {
+      "accuracy": {
+        "values": [
+          0.9727555311757177,
+          0.9706527701590785,
+          0.9733040775278844
+        ],
+        "mean": 0.9722374596208935,
+        "std": 0.0013995200223325087,
+        "n": 3
+      },
+      "macro_f1": {
+        "values": [
+          0.9648856170932647,
+          0.9651735099350249,
+          0.9662638376361201
+        ],
+        "mean": 0.96544098822147,
+        "std": 0.0007270016791430583,
+        "n": 3
+      },
+      "name": "n200",
+      "label": "At most 200 training images per class"
+    },
+    {
+      "accuracy": {
+        "values": [
+          0.9904918632291095,
+          0.9892119217407205,
+          0.9889376485646371
+        ],
+        "mean": 0.989547144511489,
+        "std": 0.0008295640634373143,
+        "n": 3
+      },
+      "macro_f1": {
+        "values": [
+          0.98689656090879,
+          0.9851970051490222,
+          0.9861154737488105
+        ],
+        "mean": 0.986069679935541,
+        "std": 0.0008507027977738623,
+        "n": 3
+      },
+      "name": "strong",
+      "label": "Stronger augmentation"
+    }
+  ],
+  "plantdoc": {
+    "strong": {
+      "images": 236,
+      "classes": 27,
+      "accuracy": {
+        "values": [
+          0.3220338983050847,
+          0.3516949152542373,
+          0.3516949152542373
+        ],
+        "mean": 0.34180790960451973,
+        "std": 0.01712479612003129,
+        "n": 3
+      },
+      "macro_f1": {
+        "values": [
+          0.3045950845806765,
+          0.32982423345504963,
+          0.335378515385931
+        ],
+        "mean": 0.32326594447388574,
+        "std": 0.016406196049231356,
+        "n": 3
+      }
+    },
+    "standard": {
+      "images": 236,
+      "classes": 27,
+      "accuracy": {
+        "values": [
+          0.2838983050847458,
+          0.2838983050847458,
+          0.2584745762711864
+        ],
+        "mean": 0.2754237288135593,
+        "std": 0.014678396674312545,
+        "n": 3
+      },
+      "macro_f1": {
+        "values": [
+          0.27802646941031534,
+          0.25919587952485834,
+          0.24627156200283035
+        ],
+        "mean": 0.26116463697933473,
+        "std": 0.015968736347952,
+        "n": 3
+      }
+    }
+  },
+  "attention": {
+    "model": "efficientnet_b0",
+    "images": 50,
+    "correct_images": 38,
+    "incorrect_images": 12,
+    "mean_leaf_attention": 0.8302841860055924,
+    "mean_leaf_attention_correct": 0.8485835186744991,
+    "mean_leaf_attention_incorrect": 0.7723362992207209,
+    "examples": [
+      {
+        "true": "Apple \u2014 Apple scab",
+        "predicted": "Apple \u2014 Apple scab",
+        "correct": true,
+        "confidence": 1.0,
+        "leaf_attention": 0.9788050651550293
+      },
+      {
+        "true": "Apple \u2014 Black rot",
+        "predicted": "Apple \u2014 Black rot",
+        "correct": true,
+        "confidence": 0.9999998807907104,
+        "leaf_attention": 0.9119269847869873
+      },
+      {
+        "true": "Apple \u2014 Cedar apple rust",
+        "predicted": "Apple \u2014 Cedar apple rust",
+        "correct": true,
+        "confidence": 0.84329754114151,
+        "leaf_attention": 0.9023062586784363
+      },
+      {
+        "true": "Apple (healthy)",
+        "predicted": "Apple (healthy)",
+        "correct": true,
+        "confidence": 0.9997780919075012,
+        "leaf_attention": 0.8012951612472534
+      },
+      {
+        "true": "Blueberry (healthy)",
+        "predicted": "Blueberry (healthy)",
+        "correct": true,
+        "confidence": 0.9999895095825195,
+        "leaf_attention": 0.878071665763855
+      },
+      {
+        "true": "Cherry \u2014 Powdery mildew",
+        "predicted": "Cherry \u2014 Powdery mildew",
+        "correct": true,
+        "confidence": 0.9999997615814209,
+        "leaf_attention": 0.9537403583526611
+      },
+      {
+        "true": "Cherry (healthy)",
+        "predicted": "Cherry (healthy)",
+        "correct": true,
+        "confidence": 0.9999887943267822,
+        "leaf_attention": 0.7977195978164673
+      },
+      {
+        "true": "Corn \u2014 Cercospora leaf spot Gray leaf spot",
+        "predicted": "Corn \u2014 Cercospora leaf spot Gray leaf spot",
+        "correct": true,
+        "confidence": 0.9887802600860596,
+        "leaf_attention": 0.8582928776741028
+      },
+      {
+        "true": "Corn \u2014 Common rust",
+        "predicted": "Corn \u2014 Common rust",
+        "correct": true,
+        "confidence": 0.9999995231628418,
+        "leaf_attention": 0.9196075797080994
+      },
+      {
+        "true": "Corn \u2014 Northern Leaf Blight",
+        "predicted": "Corn \u2014 Northern Leaf Blight",
+        "correct": true,
+        "confidence": 0.9996922016143799,
+        "leaf_attention": 0.7784482836723328
+      },
+      {
+        "true": "Corn (healthy)",
+        "predicted": "Corn (healthy)",
+        "correct": true,
+        "confidence": 0.9998356103897095,
+        "leaf_attention": 0.4843120872974396
+      },
+      {
+        "true": "Grape \u2014 Black rot",
+        "predicted": "Grape \u2014 Black rot",
+        "correct": true,
+        "confidence": 0.9999531507492065,
+        "leaf_attention": 0.954946756362915
+      },
+      {
+        "true": "Grape \u2014 Esca (Black Measles)",
+        "predicted": "Grape \u2014 Esca (Black Measles)",
+        "correct": true,
+        "confidence": 0.9999949932098389,
+        "leaf_attention": 0.9162145853042603
+      },
+      {
+        "true": "Grape \u2014 Leaf blight (Isariopsis Leaf Spot)",
+        "predicted": "Grape \u2014 Leaf blight (Isariopsis Leaf Spot)",
+        "correct": true,
+        "confidence": 0.9999972581863403,
+        "leaf_attention": 0.8924393057823181
+      },
+      {
+        "true": "Grape (healthy)",
+        "predicted": "Grape (healthy)",
+        "correct": true,
+        "confidence": 0.9998279809951782,
+        "leaf_attention": 0.7559558153152466
+      },
+      {
+        "true": "Orange \u2014 Haunglongbing (Citrus greening)",
+        "predicted": "Orange \u2014 Haunglongbing (Citrus greening)",
+        "correct": true,
+        "confidence": 0.5184001326560974,
+        "leaf_attention": 0.8989877700805664
+      },
+      {
+        "true": "Peach \u2014 Bacterial spot",
+        "predicted": "Peach \u2014 Bacterial spot",
+        "correct": true,
+        "confidence": 0.9999535083770752,
+        "leaf_attention": 0.8389468789100647
+      },
+      {
+        "true": "Peach (healthy)",
+        "predicted": "Peach (healthy)",
+        "correct": true,
+        "confidence": 0.9999957084655762,
+        "leaf_attention": 0.8279953002929688
+      },
+      {
+        "true": "Pepper, bell \u2014 Bacterial spot",
+        "predicted": "Pepper, bell \u2014 Bacterial spot",
+        "correct": true,
+        "confidence": 0.9998766183853149,
+        "leaf_attention": 0.9213452935218811
+      },
+      {
+        "true": "Pepper, bell (healthy)",
+        "predicted": "Pepper, bell (healthy)",
+        "correct": true,
+        "confidence": 0.9999997615814209,
+        "leaf_attention": 0.953363299369812
+      },
+      {
+        "true": "Potato \u2014 Early blight",
+        "predicted": "Potato \u2014 Early blight",
+        "correct": true,
+        "confidence": 0.9979652166366577,
+        "leaf_attention": 0.959296464920044
+      },
+      {
+        "true": "Potato \u2014 Late blight",
+        "predicted": "Potato \u2014 Late blight",
+        "correct": true,
+        "confidence": 0.9999570846557617,
+        "leaf_attention": 0.7470213770866394
+      },
+      {
+        "true": "Potato (healthy)",
+        "predicted": "Potato (healthy)",
+        "correct": true,
+        "confidence": 0.9942944645881653,
+        "leaf_attention": 0.7916356921195984
+      },
+      {
+        "true": "Raspberry (healthy)",
+        "predicted": "Raspberry (healthy)",
+        "correct": true,
+        "confidence": 0.9999101161956787,
+        "leaf_attention": 0.8377096056938171
+      },
+      {
+        "true": "Soybean (healthy)",
+        "predicted": "Soybean (healthy)",
+        "correct": true,
+        "confidence": 0.9993720650672913,
+        "leaf_attention": 0.8906876444816589
+      },
+      {
+        "true": "Squash \u2014 Powdery mildew",
+        "predicted": "Squash \u2014 Powdery mildew",
+        "correct": true,
+        "confidence": 0.9999943971633911,
+        "leaf_attention": 0.686694860458374
+      },
+      {
+        "true": "Strawberry \u2014 Leaf scorch",
+        "predicted": "Strawberry \u2014 Leaf scorch",
+        "correct": true,
+        "confidence": 0.999998927116394,
+        "leaf_attention": 0.8656765222549438
+      },
+      {
+        "true": "Strawberry (healthy)",
+        "predicted": "Strawberry (healthy)",
+        "correct": true,
+        "confidence": 0.9999697208404541,
+        "leaf_attention": 0.8928776383399963
+      },
+      {
+        "true": "Tomato \u2014 Bacterial spot",
+        "predicted": "Tomato \u2014 Bacterial spot",
+        "correct": true,
+        "confidence": 0.999815046787262,
+        "leaf_attention": 0.8475480079650879
+      },
+      {
+        "true": "Tomato \u2014 Early blight",
+        "predicted": "Tomato \u2014 Early blight",
+        "correct": true,
+        "confidence": 0.9994699358940125,
+        "leaf_attention": 0.8554970622062683
+      },
+      {
+        "true": "Tomato \u2014 Late blight",
+        "predicted": "Tomato \u2014 Late blight",
+        "correct": true,
+        "confidence": 0.9999873638153076,
+        "leaf_attention": 0.7953829765319824
+      },
+      {
+        "true": "Tomato \u2014 Leaf Mold",
+        "predicted": "Tomato \u2014 Leaf Mold",
+        "correct": true,
+        "confidence": 0.9999991655349731,
+        "leaf_attention": 0.9094138145446777
+      },
+      {
+        "true": "Tomato \u2014 Septoria leaf spot",
+        "predicted": "Tomato \u2014 Septoria leaf spot",
+        "correct": true,
+        "confidence": 0.9999978542327881,
+        "leaf_attention": 0.8688225746154785
+      },
+      {
+        "true": "Tomato \u2014 Spider mites Two-spotted spider mite",
+        "predicted": "Tomato \u2014 Spider mites Two-spotted spider mite",
+        "correct": true,
+        "confidence": 0.9996556043624878,
+        "leaf_attention": 0.8318266868591309
+      },
+      {
+        "true": "Tomato \u2014 Target Spot",
+        "predicted": "Tomato \u2014 Target Spot",
+        "correct": true,
+        "confidence": 0.9999594688415527,
+        "leaf_attention": 0.7901167869567871
+      },
+      {
+        "true": "Tomato \u2014 Tomato Yellow Leaf Curl Virus",
+        "predicted": "Tomato \u2014 Tomato Yellow Leaf Curl Virus",
+        "correct": true,
+        "confidence": 0.9991254210472107,
+        "leaf_attention": 0.8944893479347229
+      },
+      {
+        "true": "Tomato \u2014 Tomato mosaic virus",
+        "predicted": "Tomato \u2014 Tomato mosaic virus",
+        "correct": true,
+        "confidence": 0.9999417066574097,
+        "leaf_attention": 0.7284021377563477
+      },
+      {
+        "true": "Tomato (healthy)",
+        "predicted": "Tomato (healthy)",
+        "correct": true,
+        "confidence": 0.9991065859794617,
+        "leaf_attention": 0.8283535838127136
+      },
+      {
+        "true": "Corn \u2014 Northern Leaf Blight",
+        "predicted": "Corn \u2014 Cercospora leaf spot Gray leaf spot",
+        "correct": false,
+        "confidence": 0.5419747233390808,
+        "leaf_attention": 0.9035024642944336
+      },
+      {
+        "true": "Tomato \u2014 Late blight",
+        "predicted": "Tomato \u2014 Bacterial spot",
+        "correct": false,
+        "confidence": 0.551764726638794,
+        "leaf_attention": 0.7730594873428345
+      },
+      {
+        "true": "Grape \u2014 Esca (Black Measles)",
+        "predicted": "Grape \u2014 Black rot",
+        "correct": false,
+        "confidence": 0.8436030149459839,
+        "leaf_attention": 0.8582560420036316
+      },
+      {
+        "true": "Corn \u2014 Cercospora leaf spot Gray leaf spot",
+        "predicted": "Corn \u2014 Northern Leaf Blight",
+        "correct": false,
+        "confidence": 0.7316757440567017,
+        "leaf_attention": 0.8898867964744568
+      },
+      {
+        "true": "Tomato \u2014 Late blight",
+        "predicted": "Tomato \u2014 Bacterial spot",
+        "correct": false,
+        "confidence": 0.39816394448280334,
+        "leaf_attention": 0.6906057000160217
+      },
+      {
+        "true": "Corn \u2014 Northern Leaf Blight",
+        "predicted": "Corn \u2014 Cercospora leaf spot Gray leaf spot",
+        "correct": false,
+        "confidence": 0.9418240189552307,
+        "leaf_attention": 0.9146788120269775
+      },
+      {
+        "true": "Tomato \u2014 Early blight",
+        "predicted": "Tomato \u2014 Septoria leaf spot",
+        "correct": false,
+        "confidence": 0.7404792308807373,
+        "leaf_attention": 0.7127701044082642
+      },
+      {
+        "true": "Potato (healthy)",
+        "predicted": "Soybean (healthy)",
+        "correct": false,
+        "confidence": 0.5443311333656311,
+        "leaf_attention": 0.8382192254066467
+      },
+      {
+        "true": "Corn \u2014 Northern Leaf Blight",
+        "predicted": "Corn \u2014 Cercospora leaf spot Gray leaf spot",
+        "correct": false,
+        "confidence": 0.9995076656341553,
+        "leaf_attention": 0.5254468321800232
+      },
+      {
+        "true": "Tomato \u2014 Target Spot",
+        "predicted": "Tomato \u2014 Septoria leaf spot",
+        "correct": false,
+        "confidence": 0.8882667422294617,
+        "leaf_attention": 0.6819266676902771
+      },
+      {
+        "true": "Tomato \u2014 Spider mites Two-spotted spider mite",
+        "predicted": "Tomato \u2014 Septoria leaf spot",
+        "correct": false,
+        "confidence": 0.8476551175117493,
+        "leaf_attention": 0.6473351120948792
+      },
+      {
+        "true": "Tomato \u2014 Early blight",
+        "predicted": "Tomato \u2014 Late blight",
+        "correct": false,
+        "confidence": 0.8951372504234314,
+        "leaf_attention": 0.8323483467102051
+      }
+    ]
+  }
+}
