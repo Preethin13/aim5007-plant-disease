@@ -6,7 +6,7 @@ A color photo of one leaf is classified into one of 38 PlantVillage classes. I c
 
 ## Report
 
-The final report is `report/Final-Report.pdf` (also copied to `Final_Report_Plant_Disease.pdf`). The LaTeX source is `report/Final-Report.tex`, using the course IEEEtran template.
+The final report is `report/Final-Report.pdf`. The LaTeX source is `report/Final-Report.tex`, using the course IEEEtran template.
 
 ## Results already computed
 
