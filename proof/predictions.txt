@@ -1,0 +1,8 @@
+EfficientNet-B0 predictions on the demo leaves
+
+01_tomato_late_blight.jpg: predicted Tomato — Late blight at 100.0% (correct; expected Tomato — Late blight); leaf attention 84%
+02_tomato_healthy.jpg: predicted Tomato (healthy) at 100.0% (correct; expected Tomato (healthy)); leaf attention 80%
+03_apple_scab.jpg: predicted Apple — Apple scab at 100.0% (correct; expected Apple — Apple scab); leaf attention 94%
+04_corn_common_rust.jpg: predicted Corn — Common rust at 100.0% (correct; expected Corn — Common rust); leaf attention 67%
+05_grape_black_rot.jpg: predicted Grape — Black rot at 100.0% (correct; expected Grape — Black rot); leaf attention 91%
+06_potato_early_blight.jpg: predicted Potato — Early blight at 100.0% (correct; expected Potato — Early blight); leaf attention 93%
