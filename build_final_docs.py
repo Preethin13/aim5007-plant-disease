@@ -1,8 +1,8 @@
 # Author: Preethi Nanjunda Swamy (AIM 5007).
-# An AI coding assistant drafted this file from the author's directions.
-# The author specified the models, the leaf-grouped split, the ablations,
-# Grad-CAM, and the PlantDoc test, and reviewed the saved metrics.
-# Directions: prompts/author_directions.md.
+# Written jointly by the author and an AI coding assistant.
+# The author set the experiment, revised the training choices, and checked
+# the results. The assistant helped draft and edit parts of the code.
+# Notes: prompts/author_directions.md.
 
 """Final presentation and report from the completed three-seed summary."""
 

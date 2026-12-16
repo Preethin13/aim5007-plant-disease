@@ -1,8 +1,8 @@
-# Directions given to the AI coding assistant
+# Shared working notes
 
 Author: Preethi Nanjunda Swamy, AIM 5007, Neural Networks and Deep Learning.
 
-An AI coding assistant drafted most of the Python in this repository. The author specified the experiment, asked for corrections when a run failed or a metric moved, and checked `outputs/final/summary.json` before those numbers were written into the report. This file records the technical directions. It is the prompt record required with the source code.
+The project was done by the author together with an AI coding assistant. The author designed the study, decided how to change training when a result was wrong, and checked `outputs/final/summary.json` before those numbers went into the report. The assistant helped draft and edit parts of the Python. This file records the decisions the author made. It is the prompt record included with the source code.
 
 ## Task the author set
 

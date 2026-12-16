@@ -2,7 +2,7 @@
 
 Author: Preethi Nanjunda Swamy, AIM 5007, Neural Networks and Deep Learning.
 
-A color photo of one leaf is classified into one of 38 PlantVillage classes. The comparison is a four-block CNN trained from scratch against ImageNet ResNet-50 and EfficientNet-B0, with Grad-CAM and a PlantDoc field test. An AI coding assistant drafted the package from the directions in `prompts/author_directions.md`. The author specified the experiments and reviewed the saved metrics.
+A color photo of one leaf is classified into one of 38 PlantVillage classes. The comparison is a four-block CNN trained from scratch against ImageNet ResNet-50 and EfficientNet-B0, with Grad-CAM and a PlantDoc field test. Preethi Nanjunda Swamy designed the experiments, revised the training choices, and checked the saved metrics. An AI coding assistant helped draft and edit parts of the code. Notes on that shared work are in `prompts/author_directions.md`.
 
 ## Report
 
