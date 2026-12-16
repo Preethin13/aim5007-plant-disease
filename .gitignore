@@ -8,3 +8,12 @@ __pycache__/
 AIM5007_Submission/
 outputs/**/*.npy
 outputs/**/*.npz
+report/
+notebooks/
+build_final_docs.py
+build_midstage_ppt.py
+build_midterm_docs.py
+*.docx
+*.pptx
+Project_Proposal_Plant_Disease_Detection.pdf
+Final_Report_Plant_Disease.pdf
